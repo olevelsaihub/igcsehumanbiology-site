@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skin and body temperature · Human Biology notes · olevels.com</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Poppins:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400&display=swap" rel="stylesheet"><style>:root{--logo:url(/igcsehumanbiology/teach-me/assets/brand/olevels-logo.png)}
+:root{--coral:#E4464F;--coral-ink:#C8323D;--navy:#3B465A;--ink:#1F2533;--muted:#5A6478;--blue:#2E86C1;--blue-50:#E3F3FC;
+ --green:#1F8F5F;--green-50:#E4F6EC;--red:#C8323D;--hand:'Kalam','Comic Sans MS',cursive;--script:'Caveat','Kalam',cursive;--ui:Poppins,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#F3F0E8;color:var(--ink)}
+.wrap{max-width:960px;margin:0 auto;padding:18px 12px 40px}
+.paper{position:relative;font-family:var(--hand);font-size:21px;line-height:1.45;background-color:#FFFDF6;border:1px solid #ECE6D6;border-radius:14px;padding:6px 18px 28px;
+ background-image:linear-gradient(90deg,transparent 46px,#F6C7CB 46px,#F6C7CB 48px,transparent 48px),repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px);
+ box-shadow:0 18px 40px -28px rgba(31,37,51,.45)}
+@media (min-width:700px){.paper{padding-left:70px;padding-right:30px}}
+@media (max-width:699px){.paper{background-image:repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px)}}
+.paper p{margin:.3rem 0}
+.mark{position:absolute;left:50%;transform:translateX(-50%);width:86%;max-width:760px;aspect-ratio:640/250;opacity:.25;pointer-events:none;z-index:0;background:var(--logo) center/contain no-repeat}
+.sec>*:not(.mark){position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0 0;flex-wrap:wrap}
+.top img{height:32px}
+.crumb{font-family:var(--ui);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.crumb b{color:var(--coral-ink)}
+.titlerow{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+h1{font-family:var(--script);font-weight:700;font-size:clamp(44px,8vw,64px);line-height:1;margin:14px 0 0;color:var(--navy)}
+.scrib{position:relative;display:inline-block}.scrib svg{position:absolute;left:0;bottom:-8px;width:100%;height:14px}
+.fcbtn{font-family:var(--ui);font-weight:700;font-size:15px;border-radius:9999px;padding:10px 20px;background:var(--coral);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+ box-shadow:0 6px 14px -8px rgba(200,50,61,.8)}
+.fcbtn:hover{background:var(--coral-ink)}
+.fcbtn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:none}
+.endrow{margin-top:26px;display:flex;justify-content:center}
+.sec{margin-top:30px;position:relative}
+h2{font-family:var(--script);font-weight:700;font-size:clamp(32px,5.5vw,40px);line-height:1.05;margin:0 0 6px;color:var(--navy);display:flex;align-items:center;gap:12px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--coral);color:var(--coral-ink);display:grid;place-items:center;font-family:var(--hand);font-weight:700;font-size:20px;transform:rotate(-6deg)}
+.kw{list-style:none;margin:0;padding:0}
+.kw li{padding:2px 0}.kw li b.w{color:var(--c)}
+.rule{margin-top:8px;border-left:6px solid var(--green);background:var(--green-50);border-radius:6px;padding:6px 12px}
+.sticky{position:relative;margin:14px 0 8px;background:#FFF27A;padding:18px 20px 14px;border-radius:2px;max-width:680px;box-shadow:0 10px 18px -10px rgba(31,37,51,.35);transform:rotate(-.6deg)}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(2deg);background:rgba(228,70,79,.35)}
+.sticky p{margin:0;font-size:23px;line-height:1.4}
+.hl{background:linear-gradient(transparent 55%,rgba(228,70,79,.35) 55%);font-weight:700}
+.fig{margin:10px 0 0}
+.fig svg{width:100%;height:auto;display:block}
+.fig.wide svg{max-width:620px;margin:0 auto}
+.fig.wide{overflow-x:auto}@media (max-width:620px){.fig.wide svg{min-width:560px}}
+.formula{display:grid;grid-template-columns:1fr 200px;gap:16px;align-items:center}
+@media (max-width:620px){.formula{grid-template-columns:1fr}.formula .fig{max-width:200px}}
+.fbig{font-size:26px;font-weight:700;color:var(--navy);border:3px solid var(--navy);border-radius:12px 16px 12px 18px;background:#fff;padding:8px 16px;display:inline-block}
+.fbig small{display:block;font-size:19px;font-weight:400;color:var(--muted)}
+.flist{list-style:none;margin:8px 0 0;padding:0}.flist li{padding:2px 0}
+.flist li::before{content:"\2192  ";color:var(--coral-ink);font-weight:700}
+.chainrule{font-weight:700;color:var(--coral-ink)}
+.chain{margin-top:12px}
+.chain h3{font-family:var(--script);font-size:30px;margin:0;color:var(--navy);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.chain h3 .tag{font-family:var(--ui);font-size:13px;font-weight:700;background:var(--coral);color:#fff;border-radius:8px;padding:3px 9px}
+.chain h3 small{font-family:var(--hand);font-size:17px;color:var(--muted);font-weight:400}
+.chain ol{list-style:none;margin:2px 0 0;padding:0;counter-reset:c}
+.chain li{counter-increment:c;display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:start;padding:2px 0}
+.chain li::before{content:counter(c);width:28px;height:28px;margin-top:3px;border-radius:50%;background:var(--blue-50);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:15px}
+.chain li.star span{background:#FFF8C5;border-radius:6px;padding:0 4px}
+.chain li.star span::after{content:" \2605";color:var(--coral-ink)}
+.worked{margin:6px 0 0 42px;border:2px dashed #B9C3D3;border-radius:10px;padding:6px 12px;background:#fff}
+.worked b.e{font-family:var(--ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
+.compare{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.two>div{background:#fff;border:2px solid #E2E5EA;border-radius:12px;padding:8px 14px}
+.two h4{margin:0;font-family:var(--script);font-size:28px}
+.graph{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:center}
+@media (max-width:700px){.graph{grid-template-columns:1fr}}
+.gkey{list-style:none;margin:0;padding:0}
+.gkey li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:3px 0}
+.gkey b.l{width:28px;height:28px;border-radius:50%;background:#FFF27A;border:2px solid var(--ink);display:grid;place-items:center;font-size:15px}
+.traps{list-style:none;margin:0;padding:0}
+.traps li{padding:3px 0}
+.traps .x{color:var(--red);font-weight:700}.traps s{color:var(--red);text-decoration-color:rgba(200,50,61,.6);text-decoration-thickness:2px}
+.traps .ok{color:var(--green);font-weight:700}
+.gl{font-family:var(--hand);font-size:.78em;font-weight:400;color:#5A6478;white-space:normal}
+.gl i[lang=ur]{font-family:'Noto Nastaliq Urdu',serif;font-style:normal;font-size:1em;line-height:1;color:#1F8F5F}
+.foot{margin-top:26px;text-align:center;font-family:var(--ui);font-size:12px;color:var(--muted)}
+/* flashcards page */
+.fc{margin-top:22px;display:grid;justify-items:center;gap:14px}
+.fc-count{font-family:var(--ui);font-size:14px;color:var(--muted);font-weight:600}
+.card{width:min(100%,600px);min-height:260px;perspective:1200px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.card .in{position:relative;width:100%;min-height:260px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:24px 28px 40px;display:grid;place-items:center;text-align:center;font-size:27px;line-height:1.35;
+ box-shadow:0 12px 24px -16px rgba(31,37,51,.5)}
+.card .front{background:#fff;border:3px solid var(--navy);color:var(--navy);font-weight:700}
+.card .back{background:#FFF27A;border:3px solid var(--ink);transform:rotateY(180deg)}
+.card .face small{position:absolute;bottom:12px;left:0;right:0;font-family:var(--ui);font-size:12px;color:var(--muted);font-weight:600}
+.fc-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{font-family:var(--ui);font-weight:600;font-size:15px;border-radius:9999px;padding:10px 20px;cursor:pointer;background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.again{border-color:var(--red);color:var(--red)}.btn.got{border-color:var(--green);color:#fff;background:var(--green)}
+.fc-done{font-size:26px;text-align:center;color:var(--green);font-weight:700}
+@media print{
+ @page{size:A4;margin:12mm}
+ .paper{zoom:.7;border:0;box-shadow:none;padding-bottom:0}
+ .fcbtn,.endrow{display:none!important}
+ .foot{margin-top:8px}.sec{margin-top:22px}
+ body{background:#fff}.wrap{padding:0;max-width:none}
+ h2,.chain h3,.chainrule{break-after:avoid}.chain,.fig,.graph,.sticky,.formula,.two{break-inside:avoid}
+ .sticky{transform:none}
+}
+</style></head><body><div class="wrap"><main class="paper"><div class="top"><div class="crumb"><b>Type 8</b> · Homeostatic mechanisms · Homeostatic mechanisms · asked 13 times</div><img src="/igcsehumanbiology/teach-me/assets/brand/olevels-logo.png" alt="olevels.com School"></div><div class="titlerow"><h1><span class="scrib">Skin and body temperature<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M3 9 C 60 2, 120 13, 180 6 S 260 4, 297 8" stroke="#E4464F" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span></h1><a class="fcbtn" href="hbi-skin-thermoregulation-responses-flashcards.html">&#127183; Do flashcards of this</a></div><section class="sec" id="s1"><div class="mark" aria-hidden="true" style="top:20px"></div><h2><span class="num">1</span>Key words</h2><ul class="kw"><li style="--c:#7C3AED"><b class="w">hypothalamus</b> = part of the brain that detects blood temperature.</li><li style="--c:#C8323D"><b class="w">vasodilation <small class="gl">(<i lang="ur" dir="rtl">چوڑا ہونا</i>)</small></b> = arterioles in the skin get wider.</li><li style="--c:#2E86C1"><b class="w">vasoconstriction <small class="gl">(<i lang="ur" dir="rtl">تنگ ہونا</i>)</small></b> = arterioles in the skin get narrower.</li><li style="--c:#3B465A"><b class="w">shunt vessel</b> = a short cut below the surface capillaries.</li><li style="--c:#D97706"><b class="w">radiation</b> = heat given off from the skin.</li><li style="--c:#1F8F5F"><b class="w">evaporates <small class="gl">(<i lang="ur" dir="rtl">بھاپ بن کر اڑنا</i>)</small></b> = liquid turns to vapour, taking heat.</li></ul></section><section class="sec" id="s2"><div class="mark" aria-hidden="true" style="top:200px"></div><h2><span class="num">2</span>The idea</h2><div class="sticky"><p>Too hot: wider arterioles and sweat.</p><p>Too cold: narrower arterioles and shivering.</p><p><span class="hl">Always say how heat is lost or kept.</span></p></div></section><section class="sec" id="s3"><div class="mark" aria-hidden="true" style="top:120px"></div><h2><span class="num">3</span>Exam answers</h2><div class="chain"><h3><span class="tag">A</span>Why does skin change on a hot day?<small>(3 or 4 marks)</small></h3><ol><li class="star"><span><b>Vasodilation</b>: arterioles widen (capillaries dilate).</span></li><li class=""><span>The <b>shunt vessel constricts</b>.</span></li><li class="star"><span><b>More blood flows</b> near the skin surface, so it looks red.</span></li><li class="star"><span><b>More heat is lost</b> through the skin by <b>radiation</b>.</span></li><li class=""><span>This <b>lowers body temperature</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">B</span>Draw the skin on a hot day<small>(2 marks)</small></h3><ol><li class=""><span>Draw the same diagram again.</span></li><li class="star"><span>Make the <b>shunt vessel</b> noticeably <b>narrower</b>.</span></li><li class="star"><span>Make the <b>capillaries</b> noticeably <b>wider</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">C</span>How does sweating cool the body?<small>(2 or 3 marks)</small></h3><ol><li class="star"><span>Sweat glands <b>produce sweat</b>.</span></li><li class="star"><span>Sweat <b>evaporates</b> from the skin surface.</span></li><li class="star"><span>It uses <b>heat energy</b> from the body or blood.</span></li><li class=""><span>So body temperature falls.</span></li></ol></div><div class="chain"><h3><span class="tag">D</span>Complete the temperature control diagram<small>(6 marks)</small></h3><ol><li class="star"><span>The <b>hypothalamus detects</b> the rise in blood temperature.</span></li><li class="star"><span><b>Arterioles dilate</b> (vasodilation).</span></li><li class="star"><span><b>Sweat evaporates</b>.</span></li><li class="star"><span><b>More heat is lost</b> from the skin, <b>by radiation</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">E</span>Name or explain another temperature response<small>(1 to 3 marks)</small></h3><ol><li class=""><span>Hot: <b>hairs lie flat</b>, less air trapped, more heat radiated.</span></li><li class="star"><span>Cold: <b>vasoconstriction</b>, skin vessels narrow.</span></li><li class="star"><span>Cold: <b>shivering</b> or increased <b>metabolic rate</b>.</span></li><li class=""><span>Cold: <b>hairs stand on end</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">F</span>Why more sweat or skin blood in exercise?<small>(3 to 5 marks)</small></h3><ol><li class="star"><span>Muscles are more active and need <b>more energy</b>.</span></li><li class="star"><span>There is <b>more respiration <small class="gl">(releasing energy from food · <i lang="ur" dir="rtl">خلیوں میں توانائی نکالنے کا عمل</i>)</small></b>.</span></li><li class="star"><span><b>Heat</b> is released, so <b>body temperature rises</b>.</span></li><li class="star"><span>More blood goes to the skin, or <b>more sweat</b> is made.</span></li><li class=""><span><b>Heat is lost</b> from the body, by radiation or evaporation.</span></li><li class=""><span>A <b>warmer room</b> also increases sweating.</span></li></ol></div><div class="chain"><h3><span class="tag">G</span>Why does sweating vary between people and days?<small>(5 marks)</small></h3><ol><li class="star"><span><b>Exercise or activity</b> varies.</span></li><li class="star"><span>More activity means more <b>aerobic <small class="gl">(using oxygen · <i lang="ur" dir="rtl">آکسیجن کے ساتھ</i>)</small> respiration</b>.</span></li><li class=""><span>So more heat is given off.</span></li><li class="star"><span><b>External temperature</b> varies: hotter means more sweating.</span></li><li class=""><span><b>Body mass</b> varies.</span></li><li class=""><span><b>Water in the body</b> or fluid intake varies.</span></li></ol></div></section><section class="sec" id="s4"><h2><span class="num">4</span>Don't write</h2><ul class="traps"><li><span class="x">&#10007;</span> <s>&ldquo;Capillaries move to the surface.&rdquo;</s> <span class="ok">&#10003;</span> They do not move. <b>Blood flow</b> changes.</li><li><span class="x">&#10007;</span> <s>&ldquo;Sweat cools you.&rdquo; (only)</s> <span class="ok">&#10003;</span> It <b>evaporates</b>, using body heat.</li><li><span class="x">&#10007;</span> <s>&ldquo;Muscles produce energy.&rdquo;</s> <span class="ok">&#10003;</span> Muscles <b>release</b> energy by respiration.</li><li><span class="x">&#10007;</span> <s>Mixing up dilation and constriction.</s> <span class="ok">&#10003;</span> Di<b>lation</b>: wider. Con<b>striction</b>: narrower.</li><li><span class="x">&#10007;</span> <s>Only &ldquo;the room was hot&rdquo; for more sweat.</s> <span class="ok">&#10003;</span> Add <b>activity</b> and respiration too.</li></ul></section><div class="endrow"><a class="fcbtn" href="hbi-skin-thermoregulation-responses-flashcards.html">&#127183; Do flashcards of this</a></div><p class="foot">&copy; 2026 olevels.com School</p></main></div></body></html>
