@@ -246,5 +246,5 @@
     });
   }
 
-  window.Mastery = { NOTICE: NOTICE, mount: mount, mountBlock: mountBlock, perType: perType, band: band, load: loadStore, parseNumber: parseNumber, isCorrect: isCorrect, draw: draw, tidy: tidy, roundDp: roundDp, roundSf: roundSf, SIZE: SIZE };
+  window.Mastery = { questionHtml: questionHtml, markOne: markOne, NOTICE: NOTICE, mount: mount, mountBlock: mountBlock, perType: perType, band: band, load: loadStore, parseNumber: parseNumber, isCorrect: isCorrect, draw: draw, tidy: tidy, roundDp: roundDp, roundSf: roundSf, SIZE: SIZE };
 })();

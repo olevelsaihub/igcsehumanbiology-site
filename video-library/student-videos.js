@@ -19,8 +19,8 @@
   function loadGuidedPlayer() {
     guidedAssets ||= chapterPlayerReady.then(() => new Promise(resolve => {
       if (window.olvMountGuidedPlayer) { resolve(window.olvMountGuidedPlayer); return; }
-      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=20261224h1'; document.head.append(css);
-      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=20261224h1';
+      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=20261225v1'; document.head.append(css);
+      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=20261225v1';
       script.onload = () => resolve(window.olvMountGuidedPlayer); script.onerror = () => resolve(null); document.head.append(script);
     }));
     return guidedAssets;
@@ -103,9 +103,11 @@
       let chapterPlayer, guidedPlayer, guidedMount, selection = 0;
       const ensureGuided = () => {
         if (!lesson.guidedSteps) return Promise.resolve(null);
-        guidedMount ||= loadGuidedPlayer().then(mount => {
+        guidedMount ||= loadGuidedPlayer().then(async mount => {
           if (!mount || !dialog.isConnected) return null;
-          guidedPlayer = mount(video, lesson.guidedSteps, {status:seekStatus});
+          const quiz = window.olvLoadVideoQuiz ? await window.olvLoadVideoQuiz(id, lesson.language || 'en', lesson.guidedSteps) : null;
+          if (!dialog.isConnected) return null;
+          guidedPlayer = mount(video, lesson.guidedSteps, {status:seekStatus, quiz});
           return guidedPlayer;
         });
         return guidedMount;

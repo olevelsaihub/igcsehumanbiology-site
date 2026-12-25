@@ -21,3 +21,72 @@
 .olv-guided-navigation button{min-width:72px}
 .olv-guided-status{min-height:1.5em;font:14px/1.5 system-ui;color:#61747f}
 @media(max-width:600px){.olv-guided-stage.is-checkpoint{min-height:365px}.olv-guided-checkpoint{padding:12px}.olv-guided-card{padding:20px}.olv-guided-card p{font-size:15px;margin-bottom:16px}.olv-guided-card button{font-size:16px}.olv-guided-current{font-size:14px}}
+
+/* Brand watermark: lesson pages carry no page logo, because the lesson video itself has the centred olevels.com School logo burned in. */
+
+/* Teach Me questions (Nov 2026): the pause card holds one question; the card scrolls if the figure is tall. */
+.olv-guided-stage.is-question{min-height:min(620px,82vh)}
+.olv-guided-stage.is-question .olv-guided-checkpoint{place-items:start center;overflow-y:auto}
+.olv-guided-stage.is-question .olv-guided-card{width:min(100%,640px);text-align:left}
+.olv-quiz[hidden]{display:none}
+.olv-quiz-list{list-style:none;margin:0 0 16px;padding:0}
+.olv-quiz .mc-q{margin:0;padding:0;border:0;background:none}
+.olv-quiz .mc-stem{margin:0 0 12px;font-weight:600;font-size:17px}
+.olv-quiz .mc-stem em{font-weight:400;color:#61747f}
+.olv-quiz .mc-options label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid #c7d9d4;border-radius:10px;margin:8px 0;cursor:pointer;background:#fff}
+.olv-quiz .mc-options label:hover{border-color:#17816c}
+.olv-quiz .mc-options input{margin-top:5px;accent-color:#17816c}
+.olv-quiz .mc-options label:has(input:checked){border-color:#17816c;background:#eef8f5}
+.olv-quiz .mc-num{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.olv-quiz .mc-num input{padding:10px 12px;border:1px solid #aac6be;border-radius:9px;font:inherit;width:170px;max-width:60vw}
+.olv-quiz .mc-figure{margin:4px 0 12px;overflow-x:auto}
+.olv-quiz .mc-svg{width:100%;max-width:560px;height:auto;background:#fbfcfd;border:1px solid #dbe6e2;border-radius:8px}
+.olv-quiz .mc-svg-small{max-width:300px}
+.olv-quiz .mc-feedback{margin-top:12px;padding:10px 12px;border-radius:10px;font-size:15px}
+.olv-quiz .mc-q.is-right .mc-feedback{background:#eaf7f0;border:1px solid #9fd3bb}
+.olv-quiz .mc-q.is-wrong .mc-feedback{background:#fff3f3;border:1px solid #efb3b8}
+.olv-quiz .mc-q.is-right label:has(input:checked){border-color:#3d9f74}
+.olv-quiz .mc-q.is-wrong label:has(input:checked){border-color:#d9646b;background:#fff6f6}
+.olv-guided-card button:disabled{opacity:.45;cursor:not-allowed;filter:none}
+.olv-guided-tools button:disabled{opacity:.5;cursor:not-allowed}
+.olv-quiz-score{font-weight:700;color:#20354a;background:#fff8e1;border:1px solid #e6d18f;border-radius:999px;padding:4px 12px;font-size:14px}
+.olv-quiz-score[hidden]{display:none}
+.olv-guided-card[data-band] h2{font-size:clamp(28px,4vw,40px)}
+.olv-guided-card[data-band="full"] h2{color:#17816c}
+.olv-guided-card[data-band="good"] h2{color:#9a6a00}
+.olv-guided-card[data-band="low"] h2{color:#b5432f}
+@media(max-width:600px){.olv-guided-stage.is-question{min-height:78vh}.olv-quiz .mc-stem{font-size:16px}.olv-quiz .mc-num input{width:130px}}
+
+/* Questions every few sentences (Nov 2026): H5P-style dots on the timeline show where each question is; the part not yet watched is shaded. */
+.olv-guided-track{position:relative;flex:1 0 100%;width:100%;height:30px}
+.olv-guided-track .olv-guided-timeline{position:relative;z-index:1;display:block}
+.olv-guided-marks,.olv-guided-unwatched{position:absolute;pointer-events:none}
+.olv-guided-marks{inset:0 8px;z-index:2}
+.olv-guided-dot{position:absolute;top:50%;left:calc(var(--at) * 100%);width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#f2b705;border:2px solid #fff;box-shadow:0 0 0 1px #8a6d00;box-sizing:border-box}
+.olv-guided-dot.is-right{background:#17816c;box-shadow:0 0 0 1px #0d5a4b}
+.olv-guided-dot.is-wrong{background:#d9534f;box-shadow:0 0 0 1px #8f2b28}
+.olv-guided-unwatched{top:50%;height:8px;margin-top:-4px;left:calc(8px + (100% - 16px) * var(--from));right:8px;z-index:2;border-radius:4px;background:repeating-linear-gradient(135deg,#9aa9b3 0 4px,#d5dde2 4px 8px);opacity:.85}
+.olv-guided-unwatched[hidden]{display:none}
+.olv-guided-legend{flex:1 0 100%;margin:0;font:13px/1.4 system-ui;color:#61747f;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.olv-guided-legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#f2b705;box-shadow:0 0 0 1px #8a6d00}
+.olv-guided-legend .dot.is-right{background:#17816c;box-shadow:0 0 0 1px #0d5a4b;margin-left:8px}
+.olv-guided-legend .dot.is-wrong{background:#d9534f;box-shadow:0 0 0 1px #8f2b28;margin-left:8px}
+.olv-guided-legend .shade{display:inline-block;width:22px;height:8px;border-radius:4px;margin-left:8px;background:repeating-linear-gradient(135deg,#9aa9b3 0 4px,#d5dde2 4px 8px)}
+.olv-guided-card .olv-guided-skip{margin-top:10px;min-height:40px;border:1px dashed #8a9aa5;background:#f6f8f9;color:#3b4b57;font-size:14px}
+.olv-guided-card .olv-guided-skip[hidden]{display:none}
+
+/* Full screen (14 Nov 2026, student feedback): the whole lesson goes full screen (video, question cards and timeline), so a question no longer ends full screen. */
+.olv-guided-tools .olv-guided-full{min-width:0}
+.olv-guided-shell:fullscreen{display:flex;flex-direction:column;box-sizing:border-box;width:100%;height:100%;padding:10px 14px;background:#fff;color:#20354a;overflow:auto}
+.olv-guided-shell:-webkit-full-screen{display:flex;flex-direction:column;box-sizing:border-box;width:100%;height:100%;padding:10px 14px;background:#fff;color:#20354a;overflow:auto}
+.olv-guided-shell.is-full .olv-guided-stage{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;border-radius:10px}
+.olv-guided-shell.is-full .olv-guided-stage video{width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:contain;border-radius:0}
+.olv-guided-shell.is-full .olv-guided-stage.is-question{min-height:0}
+.olv-guided-shell.is-full .olv-guided-tools{flex:0 0 auto;margin:8px 0 0}
+.olv-guided-shell.is-full .olv-guided-legend,.olv-guided-shell.is-full .olv-guided-status{display:none}
+html.dk.dkc .olv-guided-shell.is-full,html.dk.dkv .olv-guided-shell.is-full{background:var(--dk-bg,#111b24);color:#c9d6e2}
+/* Corner full screen button on the video (16 Nov 2026, student feedback). */
+.olv-guided-stage .olv-guided-corner-full{position:absolute;top:10px;right:10px;z-index:5;width:44px;height:44px;padding:0;border:0;border-radius:10px;background:rgba(20,32,45,.72);color:#fff;font:700 22px/44px system-ui;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.olv-guided-stage .olv-guided-corner-full:hover{background:rgba(20,32,45,.9)}
+.olv-guided-stage .olv-guided-corner-full:focus-visible{outline:3px solid #dd554e;outline-offset:2px}
+@media print{.olv-guided-corner-full{display:none}}

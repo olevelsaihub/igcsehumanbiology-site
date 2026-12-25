@@ -1,11 +1,18 @@
-Idea. DNA is a very long molecule. It is made of many small repeating units, joined in a chain. Each unit is called a nucleotide. RNA, a single-stranded molecule that helps make proteins, is made of nucleotides too. Each nucleotide carries one base. A base is a small part that works like a letter of a code. DNA has four bases: adenine, thymine, cytosine and guanine. We write them as A, T, C and G.
-
-Method. Now look at one nucleotide. It has three parts. Find the sugar first. It is the five-sided shape in the middle, joined to both other parts. In DNA, the sugar is called deoxyribose. On the outer side of the sugar is the phosphate group. It is often drawn as a small circle. On the other side is the base. So the order is phosphate, sugar, base. In a DNA molecule, sugar and phosphate join in turn to make a long backbone. The bases point inwards, like the rungs of a ladder. A rung is one step of the ladder. Spell the names with care. In DNA the sugar is deoxyribose. Ribose is the sugar in RNA. And write phosphate, not phosphorus. If a question says describe, do not just list the parts. Say what is joined to what. The phosphate is joined to the sugar. The base is joined to the sugar too.
-
-Worked example. Here is a real exam question. DNA is formed from nucleotides. The diagram shows a single nucleotide. Name the parts labelled R, S and T. It is worth three marks. Start with S. It is the five-sided shape in the middle, joined to both other parts. So S is the sugar. In DNA, it is deoxyribose. R is the small circle on the outer side of the sugar. So R is the phosphate. T is on the other side of the sugar. In DNA it would pair with a base on the other strand. So T is a base. You could also name one, such as adenine. Here is the full answer. This answer is written by olevels.com. It is not the official mark scheme.
-
-Common mistake. A common mistake is to call the repeating unit an amino acid, or a gene. Amino acids build proteins. The unit of DNA is a nucleotide. Another mistake is to say the bases make the backbone. They do not. The backbone is only sugar and phosphate. The bases are the rungs in the middle.
-
-Your turn. This nucleotide comes from RNA, not DNA. Part J is a small circle on the outside. Part K is the five-sided shape in the middle. Part L is a rectangle on the other side. Name J, K and L. Then say which part is different from a DNA nucleotide. Pause here and work it out.
-
-Answer. Part a. Use the positions. J, the circle on the outside, is the phosphate. K, in the middle, is the sugar. This is RNA, so it is ribose. L is the base. Part b. The sugar is different. A DNA nucleotide has deoxyribose. An RNA nucleotide has ribose. So, every time: find the sugar in the middle first. The phosphate is on the outer side. The base is on the other side. Use the exact names: phosphate and deoxyribose.
+Think of a long necklace, made by joining one bead after another. Your DNA is like that. DNA is the long molecule inside your cells that carries your body's instructions. Each bead is one small unit. In the exam, you write: nucleotide.
+Now zoom in on one bead. It has three pieces, joined together. A round piece. A shape with five sides in the middle. And a flat block on the other side. What is each one called?
+The round piece is the phosphate. The middle one is a sugar, not the sugar in your chai, but a special one called deoxyribose. The block is called the base. In the exam, you write: phosphate, deoxyribose sugar, base.
+Copy these words. Nucleotide, the repeating unit. Phosphate. Deoxyribose sugar. And base. Four names, and you must spell them carefully.
+Join many of these units and you get a long strand. Down the outside, sugar and phosphate take turns. That outer chain is the backbone, like the two wooden sides of a ladder. The bases point inwards, like the steps.
+Step one. Find the sugar first. It is the piece in the middle that touches both of the others. In DNA, call it deoxyribose sugar.
+Step two. The round piece on the outer side is the phosphate. The piece on the other side of the sugar is the base.
+Step three. If the question says describe, say what is joined to what. The phosphate group is attached to the sugar. The sugar is joined to a base.
+Exam trap! In DNA, do not write ribose. Ribose is the sugar in RNA, a cousin of DNA. Write deoxyribose.
+And do not write phosphorus. Phosphorus is a different word, and the scheme rejects it. The word is phosphate. Also, the backbone is made of sugar and phosphate, never the bases.
+A real exam question, June twenty twenty-two, Paper one. The diagram shows a single nucleotide. Name the parts of the nucleotide labelled R, S and T. Three marks.
+Start with S. It sits in the middle and touches both, so S is the sugar. R is the round group on the outside, so R is the phosphate. T is on the other side, so T is a base.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper two R. The diagram shows one nucleotide, and the base is already named. Name part W and part X. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. W is the round group on the outer side, so it is the phosphate. X is in the middle, so it is the sugar, deoxyribose.
+Remember. A nucleotide is phosphate, deoxyribose sugar and base, with the sugar in the middle. The backbone is sugar and phosphate. The bases are the steps inside.
