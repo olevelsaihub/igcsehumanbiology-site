@@ -5,11 +5,11 @@
   window.olvHumanBiologyVideosLoaded = true;
   const base = '/igcsehumanbiology/video-library/';
   const style = document.createElement('link');
-  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=20261224h1'; document.head.append(style);
+  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=20261225k1'; document.head.append(style);
   const chapterPlayerReady = new Promise(resolve => {
     if (window.olvCreateChapterPlayer) { resolve(window.olvCreateChapterPlayer); return; }
     const script = document.createElement('script');
-    script.src = base + 'chapter-player.js?v=20261224h1';
+    script.src = base + 'chapter-player.js?v=20261225k1';
     script.onload = () => resolve(window.olvCreateChapterPlayer);
     script.onerror = () => resolve(null);
     document.head.append(script);
