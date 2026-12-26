@@ -1,11 +1,15 @@
-Idea. Many questions ask for a difference. Read two values, then take the smaller one from the larger one. For example, a child is 112 centimetres tall at age 6, and 130 at age 9. The difference is 130 minus 112, which is 18 centimetres.
-
-Method. Step one. Find the value of one small square. If 20 is split into 10 small squares, then one small square is worth 2. Step two. Find the two points the question names. This example graph shows one runner's breathing rate during a race. The maximum is the highest point. The resting rate is the flat part at the start, before the race. Step three. Use a ruler to read each value, and write both down: 38 and 14. Step four. Subtract the smaller from the larger. 38 minus 14 is 24 breaths per minute. For a stacked bar, the size of one part is the top of that part, minus its bottom. In this example bar, the fat part starts at 40 and ends at 55. So there are 55 minus 40, which is 15 grams of fat. Some questions ask for the full range of a curve. This made-up example curve shows the light absorbed by one cone cell. A cone cell is a cell in the eye that detects colour. Wavelength, in nanometres, tells you the colour of the light. The range is the right-hand end minus the left-hand end, where the curve meets zero: 540 minus 380 is 160 nanometres.
-
-Worked example. Here is a real exam question. The graph shows how a person's heart rate changes with exercise. You must find the difference between the maximum heart rate and the resting heart rate. Here is the graph. The y-axis starts at 40 and goes up in 20s. Each 20 is split into 10 small squares, so one small square is 2 beats per minute. The resting rate is the flat line at the start: 72. The maximum is the flat top, from 14 to 20 minutes: 156. Difference: 156 minus 72 is 84 beats per minute. Explanation by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is counting each small square as 1. Here each small square is 2 beats per minute. Always work out the scale first. Another mistake is giving one reading, like 156, instead of the difference. The question wants the gap between the two values.
-
-Your turn. The graph shows a woman's body temperature over one day. Find the difference between her highest and lowest temperatures. Pause here and work it out.
-
-Answer. Each gridline is 0.1 degrees Celsius. The highest point is 37.2, at 16 hours. The lowest point is 36.2, at 4 hours. Difference: 37.2 minus 36.2 is 1.0 degrees Celsius. So, every time: find the scale. Find the two points the question names. Read both, then subtract the smaller from the larger, and add the unit.
+You had some money, you spent some at the canteen, and you want to know the gap. A difference is that gap. Take the smaller number away from the bigger one. Many exam graphs ask for exactly this, but you must first read both numbers yourself.
+This graph shows a person's heart rate with exercise. Resting means before the exercise starts, the low flat part. Maximum means the highest point. In the exam, you write both numbers, then subtract. The line along the bottom shows time, and the line up the side shows beats each minute.
+Copy these. Maximum, the highest. Minimum, the lowest. Difference, larger take away smaller. And always the unit, the thing you count in, such as beats per minute. Sometimes the question says determine, or estimate. Both mean: show your two readings.
+Step one. Find what one small square is worth. Here twenty is split into ten squares, so each one is two. If you count each small square as one, every reading comes out wrong.
+Step two. Find the two points the question names. Step three. Read both, and write them down. Step four. Subtract, and add the unit. Writing the two readings can earn a mark, even if your final answer slips.
+Exam trap! One reading is not a difference. The top alone, one hundred and fifty-six, is not the answer. The question wants how far apart the two values are.
+And one small square is not always one. Check the scale first, or both numbers will be wrong. Use a ruler to go straight across to the side.
+A real exam question, June twenty twenty-two, Paper one. The graph shows how a person's heart rate changes with exercise. Determine the difference between the maximum heart rate and the resting heart rate. Two marks.
+The flat start reads seventy-two. The flat top reads one hundred and fifty-six. These two readings go into one subtraction. Subtract, and you get eighty-four beats per minute.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one R. The graph shows blood pressure in region one, drawn again here. Estimate the difference between the maximum and minimum blood pressure. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The highest point is one hundred and twenty. The lowest is five. Five sits a quarter of the way from nought to twenty. Take away, and you get one hundred and fifteen millimetres of mercury, the pressure unit. A reading that is very slightly off can still be accepted, if your subtraction is shown clearly.
+Remember. Check the scale, read both values, subtract, and write the unit.

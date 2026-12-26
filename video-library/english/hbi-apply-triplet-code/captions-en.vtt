@@ -1,49 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.605
-Idea. The genetic code is read in threes. Three bases in a row are called a triplet. Each triplet codes for one amino acid. Amino acids are the units that join to make a protein. So nine bases code for three amino acids.
+00:00:01.200 --> 00:00:19.351
+Think of a secret code, where every three letters stand for one word. Your DNA works like that. It has four bases, called A, T, C and G. The order of these letters is the code, and the cell reads it to build proteins.
 
-00:00:17.200 --> 00:00:43.881
-Messenger RNA, or mRNA, is a copy of the gene. On the mRNA, a triplet is called a codon. Transfer RNA, or tRNA, brings an amino acid. On the tRNA, the matching triplet is the anticodon. Use the pairing rules. RNA has uracil, U, instead of thymine. So the DNA triplet T, A, C, makes the codon A, U, G. That pairs with the anticodon U, A, C.
+00:00:19.951 --> 00:00:29.416
+Three bases in a row make a triplet. One triplet codes for one amino acid. Amino acids are the small units that join to make a protein.
 
-00:00:45.150 --> 00:01:00.445
-Method. Here is the method. First, write which molecule you start with, and which one the table uses. Then convert one base at a time. Remember, RNA has U, and DNA has T. Read in groups of three, from the start.
+00:00:32.166 --> 00:00:41.390
+Copy these. A copy of the DNA, called mRNA, carries the code. A group of three on mRNA is a codon.
 
-00:01:01.000 --> 00:01:18.853
-How many different triplets are there? Each of the three places can hold one of four bases. So four times four times four. That is four cubed, or sixty-four. For counts, each amino acid needs three bases. So multiply or divide by three, and show your working.
+00:00:41.990 --> 00:00:49.206
+A small carrier called tRNA brings the amino acid. Its group of three is the anticodon.
 
-00:01:19.450 --> 00:01:36.643
-Two quick examples. A protein has fifty amino acids. Fifty times three is one hundred and fifty bases. A strand of DNA has one hundred and fifty-three bases. One hundred and fifty-three divided by three is fifty-one amino acids.
+00:00:49.806 --> 00:00:57.752
+RNA has U, called uracil, in place of T. So A pairs with U, and C pairs with G.
 
-00:01:37.200 --> 00:01:46.181
-If a whole triplet is deleted, one amino acid is missing from the protein. The protein may then have a different shape, so it may not work.
+00:01:00.502 --> 00:01:09.084
+Step one. Check which molecule you have, and which one the table uses. Change your bases one at a time until they match.
 
-00:01:47.300 --> 00:02:04.115
-Worked example. Here is a real exam question. The diagram shows protein synthesis. Amino acid X is on a tRNA. Its anticodon, printed below it, is U, G, U. Part c asks: give the name of amino acid X.
+00:01:09.684 --> 00:01:20.537
+Step two. For a count, multiply or divide by three. An insulin gene with one hundred and fifty-three bases codes for fifty-one amino acids.
 
-00:02:04.700 --> 00:02:16.839
-The table uses DNA, so convert. The anticodon U, G, U pairs with the mRNA codon. U pairs with A, and G with C. So the codon is A, C, A.
+00:01:21.137 --> 00:01:28.540
+Step three. For the number of different codes, use four times four times four. That is sixty-four.
 
-00:02:18.850 --> 00:02:32.753
-Now convert the codon back to DNA. A came from T, C came from G, and A came from T. So the DNA triplet is T, G, T. Check: that is the anticodon, with T in place of U.
+00:01:29.140 --> 00:01:36.672
+And if one whole triplet is deleted, one amino acid goes missing. So the shape of the final protein changes.
 
-00:02:33.350 --> 00:02:45.481
-Find T, G, T in the table. It codes for threonine. So amino acid X is threonine. This answer is by olevels.com, not the official mark scheme.
+00:01:39.422 --> 00:01:45.991
+Exam trap! The number of codes is not four times three. It is four cubed.
 
-00:02:46.600 --> 00:02:59.135
-Common mistake. The common mistake here is to look up the codon A, C, A, straight in the DNA table. That gives cysteine, which is wrong. Convert to the DNA triplet first.
+00:01:46.591 --> 00:01:58.200
+And never look up an mRNA codon in a table of DNA triplets. Change it back to DNA first. T belongs to DNA, and U to RNA.
 
-00:02:59.700 --> 00:03:11.509
-Other mistakes: writing T in an RNA sequence, or U in DNA. And for the number of codes, four times three is twelve, which is wrong. It is four cubed, sixty-four.
+00:02:00.950 --> 00:02:18.459
+A real exam question, June twenty nineteen, Paper one R. Amino acid X sits on a tRNA marked U, G, U. The table gives DNA triplets. Give the name of amino acid X. One mark.
 
-00:03:12.650 --> 00:03:33.937
-Your turn. An mRNA codon is G, U, U. First, give the DNA triplet and the tRNA anticodon. Second, use the table to name the amino acid. Third, a protein has one hundred and twenty amino acids. How many bases on one DNA strand code for it? Pause here and work it out.
+00:02:19.409 --> 00:02:31.384
+Here is the picture from the paper, drawn again. X sits on top of the tRNA. Beside it is the table. Look at its heading. It lists base triplets of DNA.
 
-00:03:35.050 --> 00:03:46.983
-Answer. Part a. G pairs with C, and U pairs with A. So the DNA triplet is C, A, A. The anticodon also pairs with the codon, so it is C, A, A, too.
+00:02:32.334 --> 00:02:47.087
+The tRNA shows U, G, U. It pairs with the codon A, C, A. That codon was copied from the DNA triplet T, G, T. Now look up T, G, T.
 
-00:03:47.550 --> 00:04:00.768
-Part b. Look up C, A, A, in the DNA table. It is valine. Part c. Each amino acid needs three bases. One hundred and twenty times three is three hundred and sixty bases.
+00:02:48.037 --> 00:02:49.696
+That is the mark scheme.
 
-00:04:01.350 --> 00:04:13.540
-So, every time: match the table's molecule, convert one base at a time, and read in threes. For counts, times or divide by three. For codes, four cubed is sixty-four.
+00:02:50.296 --> 00:02:53.081
+Take a moment... and read the mark scheme.
+
+00:03:03.831 --> 00:03:20.857
+Your turn! November twenty twenty, Paper one R. The CFTR protein is made up of one thousand four hundred and eight amino acids. Calculate the number of nucleotides found in one strand of the CFTR gene. Two marks.
+
+00:03:21.457 --> 00:03:25.704
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:31.454 --> 00:03:50.875
+Answer. A nucleotide carries one base, and each amino acid needs three. So one thousand four hundred and eight times three is four thousand two hundred and twenty-four. One strand only, so do not double it. Show the multiplication as well as the final number.
+
+00:03:51.475 --> 00:03:59.809
+Remember. Match the table, and read in threes. U belongs to RNA, and T to DNA.

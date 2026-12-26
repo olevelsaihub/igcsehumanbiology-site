@@ -1,11 +1,20 @@
-Idea۔ image وہ تصویر ہے جو آپ دیکھتے ہیں، drawing یا photo میں۔ actual size، object کی اصل size ہے۔ Magnification بتاتی ہے کہ image کتنے گنا بڑی ہے۔ Magnification برابر image size تقسیم actual size۔ کبھی image خود ناپنی پڑتی ہے۔ millimetres میں ruler استعمال کریں۔ بالکل ان points کے درمیان ناپیں جن کا question میں نام ہے۔ یہاں image اسّی millimetres لمبی ہے۔
-
-Method۔ Triangle سے rearrange کرنا آسان ہو جاتا ہے۔ image اوپر ہے۔ magnification اور actual size نیچے ہیں۔ جو چاہیے اسے ڈھانپ دیں۔ Actual size برابر image تقسیم magnification۔ Image size برابر actual size ضرب magnification۔ Divide کرنے سے پہلے دونوں sizes ایک ہی unit میں ہوں۔ ایک centimetre دس millimetres ہے۔ ایک millimetre ایک ہزار micrometres ہے۔ Micrometre، cells کے لیے چھوٹی unit ہے۔ micrometres سے millimetres میں واپس جانے کے لیے ایک ہزار سے divide کریں۔ کچھ questions units metres میں دیتے ہیں۔ ایک millimetre، دس to the power minus تین metres ہے۔ ایک micrometre، دس to the power minus چھ metres ہے۔ تو ایک millimetre اب بھی ایک ہزار micrometres ہے۔ Light microscope میں دو lenses ہوتے ہیں۔ total magnification کے لیے انہیں multiply کریں۔ دس times کا eyepiece اور چالیس times کا objective، چار سو times دیتے ہیں۔ پھر چار steps۔ equation لکھیں۔ numbers ڈالیں۔ Calculate کریں۔ جو unit مانگی گئی ہو وہ دیں۔ Magnification کی کوئی unit نہیں: آگے times کا sign لکھیں۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ diagram میں ایک sperm cell ہے۔ اس کی actual length صفر اعشاریہ صفر صفر چھ صفر millimetres ہے۔ sperm cell کی image چوراسی millimetres لمبی ہے۔ magnification Calculate کریں۔ اس کے دو marks ہیں۔ پہلے values لکھیں۔ Image size، چوراسی millimetres۔ Actual size، صفر اعشاریہ صفر صفر چھ صفر millimetres۔ دونوں millimetres میں ہیں، اس لیے کسی change کی ضرورت نہیں۔ Magnification برابر image تقسیم actual۔ تو چوراسی تقسیم صفر اعشاریہ صفر صفر چھ صفر۔ یہ چودہ ہزار ہے۔ اسے times چودہ ہزار لکھیں۔ Check کریں: image، cell سے بہت بڑی ہے، تو بڑا number ٹھیک ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی الٹا divide کرنا ہے: actual تقسیم image۔ اس سے بہت چھوٹا number آتا ہے، ایک سے بھی کم۔ Image size ہمیشہ اوپر رکھیں۔ دوسری غلطیاں: ایک size millimetres میں اور دوسری micrometres میں رکھ کر divide کرنا۔ یا lens powers کو multiply کرنے کی بجائے add کرنا۔ یا question micrometres مانگے اور millimetres دینا۔
-
-Your Turn۔ ایک photo میں red blood cell کی magnification times تین ہزار ہے۔ cell کی image چوبیس millimetres چوڑی ہے۔ پہلے، اس کی actual width micrometres میں calculate کریں۔ دوسرا، eyepiece times پانچ ہے اور objective times دس۔ total magnification کیا ہے؟ یہاں رک کر خود حل کریں۔
-
-Answer۔ Part a۔ Triangle پر A کو ڈھانپیں۔ Actual برابر image تقسیم magnification۔ چوبیس تقسیم تین ہزار، صفر اعشاریہ صفر صفر آٹھ millimetres ہے۔ Question micrometres مانگتا ہے۔ ایک millimetre، ایک ہزار micrometres ہے، تو ایک ہزار سے multiply کریں۔ answer آٹھ micrometres ہے۔ Part b۔ lenses کو multiply کریں: پانچ ضرب دس، times پچاس۔ تو ہر بار: پہلے same units۔ equation کی form چنیں۔ numbers اور answer دکھائیں۔ جو unit مانگی گئی ہو وہ دیں، یا times کا sign۔
+Phone پر photo zoom کریں۔ چیز bigger لگتی ہے، مگر real چیز بڑی نہیں ہوئی۔ Picture میں جو size دکھتا ہے وہ image size ہے۔ اور real والا size، actual size ہے۔
+Magnification بتاتی ہے کہ picture کتنے times بڑی ہے۔ Exam میں آپ لکھتے ہیں: magnification equals image size divided by actual size.
+کبھی آپ کو picture خود measure کرنی ہوتی ہے۔ اس پر ruler رکھیں، جیسے maths class میں۔ اسے millimetres میں پڑھیں، بالکل انہی points کے بیچ جو question بتائے۔
+یہ لکھ لیں۔ image size نکالنا ہو تو multiply کریں: image size equals actual size times magnification. Both sizes کا unit same ہونا چاہیے۔
+ایک centimetre میں ten millimetres ہوتے ہیں۔ اور ایک millimetre میں one thousand micrometres۔ Micrometre cells کے لیے بہت چھوٹا unit ہے۔
+Light microscope میں دو lenses ہوتے ہیں۔ انہیں Multiply کریں۔ Eyepiece ten اور objective forty ہو تو four hundred۔
+Step one۔ دونوں sizes لیں، پڑھ کر یا measure کر کے۔ Step two۔ دونوں کو same unit میں بدلیں۔
+Step three۔ Equation چنیں اور numbers ڈالیں۔ Step four۔ Calculate کریں۔ Magnification کا کوئی unit نہیں، تو times sign لگائیں۔
+چاروں steps ایک بار try کریں۔ ایک real cell zero point zero five millimetres چوڑا ہے۔ Picture میں آپ measure کرتے ہیں sixty millimetres۔ دونوں millimetres ہیں، تو change کی ضرورت نہیں۔ Sixty divided by zero point zero five، جواب twelve hundred۔
+Exam trap! الٹا divide مت کریں۔ Actual کو image سے divide کیا تو tiny number آتا ہے۔
+اور دونوں lenses کو کبھی add نہ کریں۔ Ten times forty، ten plus forty نہیں۔
+ایک اور trap۔ Units۔ اگر picture millimetres میں ہو اور cell micrometres میں، تو ابھی divide نہیں ہو سکتا۔ پہلے ایک کو Change کریں، ورنہ جواب thousand times غلط ہو گا۔
+ایک real exam question، June twenty twenty-three، Paper two R۔ The sperm cell has an actual length of zero point zero zero six zero millimetres. The image is eighty-four millimetres long. Calculate the magnification of the sperm cell. Two marks.
+دونوں sizes پہلے ہی millimetres میں ہیں۔ تو image اوپر جائے گا۔ Eighty-four divided by zero point zero zero six۔ جواب آیا fourteen thousand۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty-three، Paper one۔ ایک photograph میں bacteria thirty thousand times magnified ہیں۔ اس پر bacterium X کی length fifty-five millimetres ہے۔ Micrometres میں اس کی actual length کیا ہے؟ Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Divide کریں image کو magnification سے۔ Fifty-five divided by thirty thousand، یہ zero point zero zero one eight millimetres ہے۔ Times one thousand کریں تو one point eight micrometres۔
+یاد رکھیں۔ پہلے same unit، اور image اوپر۔ جو unit مانگا ہے وہی دیں، یا magnification کے لیے times sign۔

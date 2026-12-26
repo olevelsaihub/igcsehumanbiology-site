@@ -12,7 +12,7 @@
   if (window.olvVideoQuiz) return;
   const here = document.currentScript?.src || '/igcsehumanbiology/video-library/video-questions.js';
   const base = new URL('./', here).href;
-  const mastery = new URL('../assets/mastery/mastery.js?v=20261225v1', base).href;
+  const mastery = new URL('../assets/mastery/mastery.js?v=20261226a1', base).href;
     const STORE = 'olv-igcsehumanbiology-teachme-v1';
   let engine;
   const script = src => new Promise((resolve, reject) => {

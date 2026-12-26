@@ -1,11 +1,16 @@
-Idea. A results table puts your data in order. The independent variable, the one you changed, goes in the first column. The results you measured, the dependent variable, go in the next column. Each heading names the quantity and gives its unit, like time in minutes. The units go in the heading only. The cells below hold just the numbers.
-
-Method. Step one. Rule a table with a ruler. Draw one column for each variable, and one row for each value. A list or a graph is not a table. Step two. Head the first column with the independent variable and its unit: time in minutes. Head the next column with the result and its unit: heart rate in beats per minute. Step three. Put the independent variable in order, from lowest to highest. Copy each result next to its partner. Keep the same number of decimal places in each column. A frequency table counts how many times each value appears. Make a tally: one stroke for each value. The fifth stroke crosses the other four, making a gate of five. Then count the strokes. Some questions ask you to complete a table. Fill in only the missing entry, in the same form as the rest of the column. Here the last frequency is missing. The tally has four strokes, so write 4. No unit is needed in the cell.
-
-Worked example. Here is a real exam question. A student puts potato cylinders into sugar solutions. The results are the percentage change in mass, written in a jumbled order. Concentration is in arbitrary units, au: units made up for this test. You must draw a table. The student changed the sugar concentration, so it goes in column one, with its unit, au. The result is the percentage change in mass, in per cent. Now put the concentrations in order, from 0.00 to 1.50. Then copy each result next to its partner: plus 8, plus 4, minus 1, minus 7, and minus 10. The units are in the headings, so the cells hold only numbers. This table is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is writing the unit in every cell. Put it once, in the heading. Another mistake is copying the results in the jumbled order they were given. Order the independent variable first, from lowest to highest.
-
-Your turn. A nurse records the blood groups of 12 patients: A, O, O, B, A, O, AB, O, A, O, B, O. Draw a frequency table of these results. Pause here and work it out.
-
-Answer. Head the columns: blood group, tally, and number of patients. Groups are names, not numbers, so put them from the most common to the least. Tally each one: O has six, A has three, B has two, AB has one. Then write each count in the last column. Check the total: 6 plus 3 plus 2 plus 1 is 12, the number of patients. So, every time: rule the table. Put the independent variable first, with its unit in the heading. Put the values in order. Copy each result next to its partner.
+Think of the class register. Names go down one side, and each name has its own row. A results table is the same: neat boxes, where every number has its own place. The examiner can find any result at once, without hunting through sentences.
+The thing you chose to change goes first. The thing you measured goes next. Like pocket money: first the day, then the rupees spent. In the exam, you write: two column table, with headings.
+Copy these. A heading names what is in the column, and its unit, meaning what you count it in. The numbers go in correct order. If you counted minutes, the heading says minutes, and the boxes below hold just numbers.
+Sometimes you count with a tally: one stroke for each, and the fifth stroke crosses the other four. That makes groups of five, easy to add.
+Step one. Rule the table with a ruler. Step two. Head the first column with what was changed, and the next with what was measured. Put each unit in its heading. A heading with no unit can lose the mark, so check both columns.
+Step three. Order the first column, smallest to biggest. Step four. Copy each result beside its partner. Read across each row once more, to be sure no number has slipped down.
+Exam trap! Do not write the unit in every box. Write it once, in the heading.
+And do not copy a jumbled list as it is. Put it in order first. A list or a graph is not a table. Ruled lines and headings are what make it a table.
+A real exam question, June twenty twenty-five, Paper two. Potato cylinders sit in different sugar solutions. You get each concentration in a u, a made-up unit for this test, and the percentage change in mass. Draw a table to display the results. Four marks.
+The sugar concentration was changed, so it goes first, with a u. The percentage change goes second. Then order them: nought, to one point five. A minus sign means the mass went down. Keep that sign, because without it the result says the opposite.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper two R. A bar chart shows a student's pulse rate, in beats per minute, after walking, jogging and running. Draw a table that the student could use to record these results. Three marks.
+Draw your answer. When you are ready, choose Continue to Answer.
+Answer. A ruled table. One column headed activity, and one headed pulse rate in beats per minute. Then a row each for walking, jogging and running. The question says record, so the empty table already earns these marks.
+Remember. Rule it, head it with units, and keep the right order.

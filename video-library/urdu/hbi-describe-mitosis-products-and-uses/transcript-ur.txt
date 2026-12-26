@@ -1,11 +1,18 @@
-Idea۔ Mitosis ایک قسم کی cell division ہے۔ ایک parent cell دو daughter cells میں divide ہوتا ہے۔ Chromosome، nucleus میں DNA کا ایک لمبا دھاگہ ہے۔ یہاں ہم سادگی کے لیے چار chromosomes بناتے ہیں۔ دونوں daughter cells genetically identical ہیں۔ ان میں ایک دوسرے کے، اور parent کے، بالکل وہی chromosomes ہیں۔ انسان کے body cell میں چھیالیس chromosomes ہوتے ہیں، تئیس pairs میں۔ اسے diploid کہتے ہیں۔ تو ہر daughter cell میں بھی چھیالیس ہیں۔
-
-Method۔ تو جب پوچھا جائے کہ mitosis کیا بناتا ہے، تین facts دیں۔ دو cells۔ Genetically identical۔ Diploid، parent جتنے chromosomes کے ساتھ۔ Mitosis، cell cycle کا ایک حصہ ہے۔ پہلے cell بڑھتا ہے۔ وہ نئے organelles، یعنی cell کے چھوٹے حصے، اور proteins بناتا ہے۔ پھر وہ اپنے DNA کی copy بناتا ہے۔ پھر تھوڑا اور بڑھتا ہے۔ پھر mitosis سے nucleus divide ہوتا ہے۔ آخر میں cytoplasm divide ہوتا ہے، اور دو cells بنتے ہیں۔ جسم mitosis کیوں استعمال کرتا ہے؟ Growth کے لیے، زیادہ cells سے بڑا جسم بنتا ہے۔ Repair کے لیے، نئے cells خراب cells کی جگہ لیتے ہیں، جیسے ٹوٹی ہڈی میں۔ کچھ جاندار اسے asexual reproduction کے لیے بھی استعمال کرتے ہیں۔ Asexual کا مطلب ہے صرف ایک parent کے ساتھ۔ اس سے clones بنتے ہیں، یعنی identical copies۔ Mitosis کو meiosis سے نہ ملائیں۔ Mitosis دو identical cells بناتا ہے، ہر ایک میں چھیالیس chromosomes۔ Meiosis چار cells بناتا ہے۔ ہر ایک میں صرف تئیس chromosomes ہیں، آدھی تعداد۔ اسے haploid کہتے ہیں۔ وہ سب مختلف ہیں۔ Meiosis، gametes بناتا ہے، یعنی sex cells۔ کچھ سوالات میں cell میں DNA کی mass کا graph دکھایا جاتا ہے۔ جب DNA کی copy بنتی ہے تو mass دگنی ہو جاتی ہے۔ جب cell دو میں divide ہوتا ہے تو mass واپس آدھی رہ جاتی ہے۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Describe کریں کہ cell کے mitosis سے گزرنے پر کیا بنتا ہے۔ دو marks۔ دو marks، تو دو features۔ Feature ایک، mitosis دو daughter cells بناتا ہے، جو ایک دوسرے کے اور parent کے genetically identical ہیں۔ Feature دو، ہر daughter cell diploid ہے۔ اس میں چھیالیس chromosomes ہیں، parent cell جتنے۔ یہ پورا جواب ہے۔ یہ جواب olevels dot com نے لکھا ہے۔ یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ کہنا ہے کہ mitosis چار cells بناتا ہے، آدھے chromosomes کے ساتھ۔ وہ meiosis ہے۔ Mitosis دو cells بناتا ہے، پورے چھیالیس کے ساتھ۔ ایک اور غلطی، cells کو similar کہنا۔ Genetically identical لکھیں۔ اور انسانوں میں gametes بنانا کبھی mitosis کا use نہ لکھیں۔
-
-Your Turn۔ ایک nucleus میں چھ chromosomes ہیں، ایک لمبی pair، ایک درمیانی pair اور ایک چھوٹی pair۔ پہلا، mitosis سے بننے والے دو nuclei draw کریں۔ دوسرا، ایک لڑکے کے گھٹنے پر کٹ لگتا ہے۔ Mitosis کیسے مدد کرتا ہے؟ یہاں رک کر خود حل کریں۔
-
-Answer۔ Part a۔ دو nuclei draw کریں۔ ہر ایک کو بالکل وہی chromosomes دیں جو parent میں تھے، ایک لمبی pair، ایک درمیانی pair اور ایک چھوٹی pair۔ ہر ایک میں چھ۔ Part b۔ کٹ کے ساتھ والے skin cells، mitosis سے divide ہوتے ہیں۔ اس سے ایسے نئے cells بنتے ہیں جو پرانے cells کے identical ہیں۔ وہ خالی جگہ بھرتے ہیں اور skin کی repair کرتے ہیں۔ تو ہر بار، mitosis دو cells بناتا ہے۔ وہ genetically identical اور diploid ہیں، چھیالیس chromosomes کے ساتھ۔ یہ growth، repair اور asexual reproduction کے لیے استعمال ہوتا ہے۔
+Bicycle سے گریں اور knee چھل جائے، تو skin دوبارہ آ جاتی ہے۔ کیسے؟ آپ کے cells اپنی copy بناتے ہیں۔ One cell دو میں splits ہوتا ہے۔ اسے mitosis کہتے ہیں۔ یہ body میں بار بار ہوتا ہے، تاکہ ضرورت پر new cells ready ہوں۔
+Nucleus کے اندر chromosomes ہیں، DNA کے لمبے دھاگے جن میں آپ کی instructions ہیں۔ Human body cell میں forty-six ہوتے ہیں۔ ہم صرف four بناتے ہیں۔ دونوں new cells کو پہلے cell والا ہی set ملتا ہے۔
+یہ لکھ لیں۔ Two genetically identical cells۔ Identical یعنی بالکل same، جیسے one page کی دو photocopies۔ دونوں new cells آپس میں match کرتے ہیں، اور پہلے cell سے بھی۔
+دوسرا word ہے diploid، اسے two n بھی لکھتے ہیں۔ مطلب cell کے پاس chromosomes کا پورا set ہے، pairs میں۔ اور دو uses: growth، یعنی بڑا ہونا، اور repair، یعنی damage ٹھیک کرنا۔ Baby کا لمبا ہونا growth ہے۔ Cut کا ٹھیک ہونا repair ہے۔ کچھ living things mitosis سے اپنی copies بھی بناتی ہیں، صرف one parent سے۔
+Step one۔ Mitosis کیا بناتا ہے؟ Cells کی number لکھیں، پھر لکھیں کہ وہ genetically identical ہیں۔ دونوں ideas لکھیں، صرف new cells لکھنا کافی نہیں۔
+Step two۔ ساتھ لکھیں کہ وہ diploid ہیں۔ Human میں ہر cell کے forty-six chromosomes۔
+Step three۔ Body اسے کیوں use کرتی ہے؟ لکھیں growth یا repair۔
+Mitosis سے پہلے cell بڑا ہوتا ہے اور DNA copy کرتا ہے۔ Nucleus کے بعد باقی cell بھی split ہوتا ہے۔ Graph پر DNA آدھا ہو جاتا ہے۔ آپ لکھتے ہیں: cell dividing, cytokinesis.
+Exam trap! Mitosis کو meiosis سے mix نہ کریں۔ Meiosis دوسری طرح کی cell division ہے۔ وہ sex cells بناتا ہے، یعنی egg اور sperm، جن میں آدھے chromosomes ہوتے ہیں۔
+Mitosis سے two cells، ہر one میں forty-six chromosomes۔ Meiosis سے four cells، ہر one میں صرف twenty-three۔ اور similar کبھی نہ لکھیں۔ Identical لکھیں۔
+ایک real exam question، November twenty twenty-one، Paper one۔ Describe what is produced when a cell undergoes mitosis. Two marks.
+Word ہے produced، تو new cells کی بات کریں۔ Two marks، تو two facts۔ First، کتنے cells، اور کتنے alike۔ Second، ان کا chromosomes کا set۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper two R۔ Draw one straight line from each type of cell division to the cells produced. Two marks. Four boxes دیکھیں۔ سوچیں کہ ہر type کتنے cells اور کتنے chromosomes دیتی ہے۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Mitosis جڑتا ہے two cells سے، ہر one میں forty-six chromosomes۔ Meiosis جڑتا ہے four cells سے، ہر one میں twenty-three۔ باقی two boxes خالی رہتے ہیں۔
+یاد رکھیں۔ Mitosis two identical، diploid cells بناتا ہے۔ Body اسے growth اور repair کے لیے use کرتی ہے۔

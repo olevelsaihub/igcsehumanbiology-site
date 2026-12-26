@@ -1,11 +1,20 @@
-Idea۔ Variable وہ factor ہے جو بدل سکتا ہے۔ ایک student وہی enzyme تین tubes میں ڈالتی ہے۔ Enzyme ایک protein ہے جو reaction تیز کرتا ہے۔ وہ ہر tube کو مختلف temperature پر رکھتی ہے: بیس، چالیس اور ساٹھ degrees Celsius۔ یہ اس نے جان بوجھ کر چنے۔ جو factor آپ جان بوجھ کر بدلیں، وہ independent variable ہے۔ پھر وہ measure کرتی ہے کہ ہر tube کو اپنا food digest کرنے میں کتنا وقت لگتا ہے۔ یہ times اس نے نہیں چنے۔ وہ انہیں پڑھتی ہے۔ جو آپ effect دیکھنے کے لیے measure کریں، وہ dependent variable ہے۔ یہ independent variable پر depend کرتا ہے۔ باقی سب کچھ same رہتا ہے: وہی enzyme، وہی volume، وہی pH۔ pH بتاتا ہے کہ liquid کتنا acidic یا alkaline ہے۔ جو factors same رکھے جاتے ہیں وہ control variables ہیں۔ یہ test کو fair بناتے ہیں۔
-
-Method۔ Results tables آپ کی مدد کرتے ہیں۔ Independent variable عموماً پہلے column میں ہوتا ہے۔ باقی columns میں readings ہوتی ہیں، اس لیے وہ dependent variable دکھاتے ہیں۔ Independent variable ایک type بھی ہو سکتا ہے، number نہیں۔ اس dish میں jelly پر bacteria اگتے ہیں۔ ہر paper disc میں مختلف antibiotic ہے۔ Antibiotic ایک drug ہے جو bacteria کو مارتی ہے۔ جہاں bacteria مرتے ہیں وہاں clear zone بنتا ہے۔ Independent variable، antibiotic کی type ہے۔ Dependent variable، clear zone کا diameter ہے۔ Time بھی independent variable ہو سکتا ہے۔ یہاں ایک tube oxygen gas نکالتی ہے۔ Student ہر دو منٹ بعد volume پڑھتی ہے۔ وہ times اس نے چنے، اس لیے time independent variable ہے۔ Oxygen کی volume dependent variable ہے۔ تو چار steps ہیں۔ وہ ایک factor ڈھونڈیں جو جان بوجھ کر مختلف ہے۔ وہ reading ڈھونڈیں جو ہر بار record ہوتی ہے۔ Table کے columns چیک کریں۔ پھر ہر variable کو اس کے exact نام سے لکھیں۔
-
-Worked Example۔ یہ ایک اصلی exam question ہے۔ ایک student، lipids کو digest کرنے والا enzyme، lipid solution میں ڈالتی ہے۔ Lipids یعنی fats اور oils۔ دس منٹ تک ہر منٹ pH پڑھا جاتا ہے، سینتیس اور اسی degrees Celsius پر۔ Independent اور dependent variable دیں۔ یہ دو marks کا ہے۔ یہ دونوں tables ایک ساتھ ہیں۔ ان کو compare کریں۔ ان میں کیا مختلف ہے؟ صرف temperature: سینتیس یا اسی degrees۔ یہ student نے چنے۔ اس لیے temperature independent variable ہے۔ ہر box میں کیا record ہوا ہے؟ Solution کا pH۔ اس لیے pH dependent variable ہے۔ Time کو بھی independent مانا جاتا ہے، کیونکہ student نے چنا کب پڑھنا ہے۔ یہ یہ جواب olevels dot com کا ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ سب سے عام غلطی یہ ہے کہ انہیں آپس میں بدل دیا جائے۔ pH چنا نہیں گیا تھا۔ وہ measure ہوا، اس لیے وہ independent نہیں ہو سکتا۔ ایک اور غلطی یہ ہے کہ control variable کا نام لکھ دیا جائے۔ یہاں ہر tube سینتیس degrees پر ہے۔ Temperature نہیں بدلتا، اس لیے وہ control ہے۔ Enzyme کی volume جان بوجھ کر بدلی جاتی ہے، اس لیے وہ independent variable ہے۔ آخری غلطی مبہم نام ہے۔ صرف antibiotic، یا صرف bacteria لکھنے پر کچھ نہیں ملتا۔ بالکل بتائیں کہ کیا بدلتا ہے، یا بالکل کیا measure ہوتا ہے۔
-
-Your Turn۔ چار students میں سے ہر ایک مختلف وقت تک exercise کرتا ہے: ایک، دو، تین یا چار منٹ۔ سب ایک ہی box پر step کرتے ہیں۔ فوراً بعد ہر student کا pulse rate گنا جاتا ہے، beats per minute میں۔ Independent variable، dependent variable، اور ایک control variable دیں۔ رک کر سوچیں۔
-
-Answer۔ اسے table میں رکھیں۔ Times چنے گئے تھے، اس لیے وہ پہلے column میں جاتے ہیں۔ Independent variable، exercise کرنے کا وقت ہے۔ Pulse rate گنا گیا، اس لیے dependent variable، pulse rate ہے۔ Part c۔ Control وہ ہے جو سب کے لیے same رکھا جائے۔ ایک control، box کی height ہے۔ دوسرا، exercise کی type ہے۔ تو ہر بار۔ جان بوجھ کر بدلا: independent۔ Measure کیا: dependent۔ Same رکھا: control۔ ہر ایک کو اس کے exact نام سے لکھیں۔
+Variable وہ چیز ہے جو change ہو سکتی ہے۔ Roti پکانا سوچیں۔ آپ flame خود تیز کرتے ہیں، اور دیکھتے ہیں کہ roti کتنی جلدی brown ہوتی ہے۔ جو چیز آپ جان بوجھ کر change کریں، وہ independent variable ہے۔
+Brown ہونا وہ ہے جو آپ دیکھتے ہیں۔ Science میں جو چیز آپ effect دیکھنے کے لیے measure کریں، وہ dependent variable ہے۔
+اب lab۔ تین tubes میں same enzyme ہے، یعنی ایک protein جو reaction تیز کرتا ہے۔ صرف temperature مختلف ہے۔ جو سب کچھ same رکھا، وہ control variable ہے۔
+یہ لکھ لیں۔ Independent variable، جسے آپ change کرتے ہیں۔ Dependent variable، جسے measure کرتے ہیں۔ نام exact لکھیں، جیسے type of antibiotic، یا size of bacterial growth۔
+Time بھی independent ہو سکتا ہے۔ اگر آپ خود choose کریں کہ کب reading لینی ہے، مثلاً ہر minute، تو time آپ نے set کیا ہے۔
+Step one۔ وہ ایک چیز ڈھونڈیں جو جان بوجھ کر مختلف رکھی گئی۔ Step two۔ وہ reading ڈھونڈیں جو ہر بار لی گئی۔
+Step three۔ Table میں پہلا column عام طور پر وہ ہوتا ہے جو آپ change کرتے ہیں۔ باقی columns میں readings ہوتی ہیں۔
+اب ایک dish پر try کریں۔ Bacteria agar، یعنی ایک jelly، پر اگتے ہیں۔ تین paper discs پر الگ الگ antibiotic ہے، یعنی bacteria مارنے والی drug۔ جان بوجھ کر کیا مختلف ہے؟ Type of antibiotic۔ کیا measure کرتے ہیں؟ ہر disc کے گرد clear zone۔
+Exam trap! ان دونوں کو الٹا مت کریں۔ Inhibition zone، یعنی بغیر bacteria والا clear ring، measured ہوتا ہے۔ تو یہ independent cannot ہو سکتا۔
+اور ایک vague word کافی نہیں۔ صرف Antibiotic لکھنا کمزور ہے۔ لکھیں: type of antibiotic۔
+ایک real exam question، June twenty twenty-two، Paper one R۔ ایک student دیکھتا ہے کہ lipid solution کا pH، lipid enzyme کے ساتھ، ten minutes میں دو temperatures پر کیسے بدلتا ہے۔ Give the independent variable and the dependent variable. Two marks.
+دونوں temperatures student نے خود چنے، تو temperature independent ہے۔ pH بار بار پڑھا گیا، تو pH dependent ہے۔ Time بھی accept ہوتا ہے، کیونکہ reading کا وقت اس نے چنا۔
+دیکھیں، question دونوں مانگتا ہے، دو الگ lines پر۔ ہر ایک کا one mark ہے۔ تو ہر word صحیح line پر لکھیں، swap نہ کریں۔ اگر pH کو independent لکھا تو وہ mark گیا۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-two، Paper two۔ ایک student مختلف antibacterial cleaners کو، جو bacteria مارتے ہیں، dish میں اگے bacteria پر test کرتا ہے۔ State the independent variable. One mark.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Student cleaner کو خود بدلتا ہے۔ تو لکھیں: type of antibacterial cleaner۔
+یاد رکھیں۔ جسے آپ change کریں وہ independent variable۔ جسے measure کریں وہ dependent variable۔ ہر ایک کا exact نام لکھیں۔
+جواب سے پہلے دو سوال پوچھیں۔ Student نے کیا change کیا؟ اور کیا read کیا؟ یہی دو جواب آپ کے دو variables ہیں۔

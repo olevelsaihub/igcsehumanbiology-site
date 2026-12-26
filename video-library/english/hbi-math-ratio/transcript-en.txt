@@ -1,11 +1,16 @@
-Idea. A ratio compares two amounts in a fixed order. Here there are 2 red cells and 6 blue cells. Red to blue is 2 to 6. Dividing both by 2 gives 1 to 3. For every red cell, there are 3 blue ones.
-
-Method. Step one. Write the two values in the order the question names them. If it says the healthy person compared with person A, the healthy value goes first. Step two. Check both values have the same units. Then simplify. Simplest form means dividing both sides by the biggest number that goes into both. 250 to 750 becomes 1 to 3. Step three. Make the side the question asks for equal to 1. For 1 to n, divide both sides by the first number. 4 to 10 becomes 1 to 2.5. For n to 1, divide by the second number instead: 0.4 to 1. Some questions ask how many times greater one value is. Divide one by the other. 10 is 2.5 times greater than 4, because 10 divided by 4 is 2.5. Standard form writes a big number as a number times a power of 10. These numbers work the same way. Use your calculator to divide. 4.5 times 10 to the 6, to 5.4 times 10 to the 6, becomes 1 to 1.2.
-
-Worked example. Here is a real exam question. The table shows white blood cells in three people. Calculate the ratio of white blood cells in the healthy person compared with person A, in the form 1 to n. Find the white blood cell row. The healthy person has 7500 per cubic centimetre. Person A has 13 750. The question names the healthy person first, so write 7500 to 13 750. For 1 to n, divide both sides by the first number, 7500. 7500 divided by 7500 is 1. 13 750 divided by 7500 is 1.833. Round sensibly: the ratio is 1 to 1.83. Explanation by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is the wrong order: 13 750 to 7500. The question named the healthy person first, so 7500 goes first. Another mistake is stopping too soon. 7500 to 13 750 is a ratio, but not in the form 1 to n. And 1.83 on its own needs the 1 and the colon.
-
-Your turn. At rest, a person breathes 15 times a minute. During exercise, they breathe 36 times a minute. Give the ratio of the resting rate to the exercise rate, in the form 1 to n. Pause here and work it out.
-
-Answer. The question names resting first. So write 15 to 36. Divide both sides by 15. 36 divided by 15 is 2.4. So the ratio is 1 to 2.4. So, every time: write the values in the named order. Check the units match. Divide so the asked side is 1. Write the answer with a colon.
+A ratio compares two amounts, in a fixed order. Picture two red cells and six blue cells on your desk. Red to blue is two to six. We write it with two dots in the middle, called a colon.
+Divide both sides by two, and you get one to three. So for every red cell there are three blue ones. That is the simplest form. Simplest means the numbers cannot be made any smaller together.
+The order matters. Sharing roti, adults to children is not the same as children to adults. Two adults to four children is very different from four adults to two children. In the exam, write the values in the order the question names them.
+Copy these. One to n means divide both numbers by the first one. N to one means divide both by the second one. Simplest form means divide by the biggest number that fits both. Two hundred and fifty goes into seven hundred and fifty three times.
+Step one. Write the two values in the order named. Step two. Check both have the same units. You cannot compare minutes with hours until you change them. The same goes for grams and kilograms.
+Step three. Divide so the side they want becomes one. Step four. Round sensibly, and write the colon, the two dots in the middle. Show your division, so the examiner can follow you.
+Exam trap! Writing the numbers the wrong way round. And stopping too soon. A big pair of numbers is not yet one to n. The letter n just means whatever number you end up with.
+Also, one number on its own is not a ratio. It needs the one and the colon.
+A real exam question, November twenty twenty-four, Paper one. Calculate the ratio of the number of white blood cells in the healthy person compared with person A. Write your answer in the form of one to n. Two marks.
+The table gives white blood cells per cubic centimetre. Healthy person, seven thousand five hundred. Person A, thirteen thousand seven hundred and fifty. Healthy is named first, so it goes first. Divide both by seven thousand five hundred. One to one point eight three. So person A has almost twice as many white blood cells as the healthy person.
+Here is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one R. Cereals are seventy-five per cent of one girl's diet in Area A, and fifteen per cent in Area B. Calculate the ratio of A compared with B, in the form n to one. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Write seventy-five to fifteen, because Area A comes first. The one goes on the right, so divide both by fifteen. You get five to one.
+Remember. Keep the order named, and match the units. Then make the asked side one, and write the colon.

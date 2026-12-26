@@ -1,11 +1,20 @@
-Idea. The image is the picture you see, in a drawing or a photo. The actual size is the real size of the object. Magnification tells you how many times bigger the image is. Magnification equals image size divided by actual size. Sometimes you must measure the image yourself. Use a ruler, in millimetres. Measure between the exact points the question names. Here the image is 80 millimetres long.
-
-Method. A triangle helps you rearrange it. Image is on top. Magnification and actual size are below. Cover the one you want. Actual size is image divided by magnification. Image size is actual size times magnification. Before you divide, both sizes must be in the same unit. One centimetre is ten millimetres. One millimetre is one thousand micrometres. A micrometre is a tiny unit for cells. To go back from micrometres to millimetres, divide by one thousand. Some questions give the units in metres. One millimetre is ten to the minus three metres. One micrometre is ten to the minus six metres. So one millimetre is still one thousand micrometres. A light microscope has two lenses. To find the total magnification, multiply them. An eyepiece of ten times, with an objective of forty times, gives four hundred times. Then follow four steps. Write the equation. Put in the numbers. Calculate. Give the unit asked for. Magnification has no unit: write a times sign in front.
-
-Worked example. Here is a real exam question. The diagram shows a sperm cell. Its actual length is 0.0060 millimetres. The image of the sperm cell is 84 millimetres long. Calculate the magnification. It is worth two marks. First, write the values. Image size, 84 millimetres. Actual size, 0.0060 millimetres. Both are in millimetres, so no change is needed. Magnification equals image divided by actual. So 84 divided by 0.0060. That is 14,000. Write it as times 14,000. Check: the image is much bigger than the cell, so a big number makes sense. This answer is by olevels.com, not the official mark scheme.
-
-Common mistake. A common mistake is to divide the wrong way: actual divided by image. That gives a tiny number, smaller than one. Always put the image size on top. Other mistakes: dividing with one size in millimetres and the other in micrometres. Or adding the lens powers instead of multiplying. Or giving millimetres when the question asks for micrometres.
-
-Your turn. A photo shows a red blood cell at a magnification of times 3,000. The image of the cell is 24 millimetres wide. First, calculate its actual width in micrometres. Second, an eyepiece is times 5 and the objective is times 10. What is the total magnification? Pause here and work it out.
-
-Answer. Part a. Cover A on the triangle. Actual equals image divided by magnification. 24 divided by 3,000 is 0.008 millimetres. The question asks for micrometres. One millimetre is 1,000 micrometres, so multiply by 1,000. The answer is 8 micrometres. Part b. Multiply the lenses: 5 times 10 is times 50. So, every time: same units first. Choose the form of the equation. Show the numbers and the answer. Give the unit asked for, or a times sign.
+Zoom into a photo on a phone. The thing looks bigger, but the real thing has not grown. The size you see in the picture is the image size. The real size is the actual size.
+Magnification tells you how many times bigger the picture is. In the exam, you write: magnification equals image size divided by actual size.
+Sometimes you must measure the picture yourself. Put a ruler on it, like in maths class. Read it in millimetres, between the exact points the question names.
+Copy these. To find the image size, multiply: image size equals actual size times magnification. Both sizes must use the same unit.
+A centimetre is ten millimetres. And one millimetre is a thousand micrometres. A micrometre is a tiny unit for cells.
+A light microscope has two lenses. Multiply them. An eyepiece of ten and an objective of forty give four hundred.
+Step one. Get both sizes, by reading or measuring. Step two. Change them into the same unit.
+Step three. Pick the equation and put the numbers in. Step four. Calculate. Magnification has no unit, so add a times sign.
+Try the four steps once. A real cell is zero point zero five millimetres across. In the picture, you measure sixty millimetres. Both are millimetres, so no change is needed. Sixty divided by zero point zero five gives twelve hundred.
+Exam trap! Do not divide the wrong way round. Actual divided by image gives a tiny number.
+And never add the two lenses. Ten times forty, not ten plus forty.
+One more trap. Units. If the picture is in millimetres and the cell is in micrometres, you cannot divide yet. Change one first, or your answer is a thousand times wrong.
+A real exam question, June twenty twenty-three, Paper two R. The sperm cell has an actual length of zero point zero zero six zero millimetres. The image is eighty-four millimetres long. Calculate the magnification of the sperm cell. Two marks.
+Both sizes are in millimetres already. So image goes on top. Eighty-four divided by zero point zero zero six. That gives fourteen thousand.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty-three, Paper one. A photograph shows bacteria magnified thirty thousand times. Bacterium X has a length of fifty-five millimetres on it. What is its actual length in micrometres? Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Divide the image by the magnification. Fifty-five divided by thirty thousand is zero point zero zero one eight millimetres. Times a thousand gives one point eight micrometres.
+Remember. Same unit first, and image on top. Give the unit asked for, or a times sign for magnification.

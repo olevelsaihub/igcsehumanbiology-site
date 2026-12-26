@@ -1,11 +1,15 @@
-Idea۔ Graph دو quantities کو جوڑتا ہے۔ یہ فرضی مثال ایک baby کی mass بڑھنے کے ساتھ دکھاتی ہے۔ x-axis نیچے آڑی چلتی ہے: age۔ y-axis ساتھ میں اوپر جاتی ہے: mass۔ When والا question، x value مانگتا ہے۔ How much والا question، y value مانگتا ہے۔
-
-Method۔ Step ایک۔ scale معلوم کریں۔ دو labels کے درمیان چھوٹے squares گنیں، پھر divide کریں۔ یہاں دس کے پانچ چھوٹے squares ہیں۔ دس تقسیم پانچ، دو، تو ایک چھوٹے square کی value دو ہے۔ Step دو۔ Ruler استعمال کریں۔ جو value آپ کو معلوم ہے وہاں سے curve تک line لگائیں۔ پھر آڑی line دوسری axis تک۔ پانچ مہینے پر baby کتنی بھاری ہے؟ پانچ سے اوپر جائیں، پھر آڑے ہوں۔ Step تین۔ value کو آدھے چھوٹے square کے قریب ترین تک پڑھیں، اور unit لگائیں۔ یہاں line y-axis سے تقریباً سات اعشاریہ دو kilograms پر ملتی ہے۔ کچھ questions picture دیتے ہیں۔ Proportion پورے کا fraction ہے۔ اسے estimate کرنے کے لیے ruler سے millimetres میں part اور whole ناپیں۔ پھر part کو whole سے divide کریں۔ یہاں گیارہ تقسیم چوالیس، صفر اعشاریہ دو پانچ: ایک چوتھائی۔ یہی skill bar chart پر بھی کام کرتی ہے۔ Bar کے اوپر سے y-axis تک آڑے جائیں۔ اس فرضی chart میں running کا bar پینتالیس تک پہنچتا ہے۔ تو reading پینتالیس kilojoules per minute ہے۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Graph میں ایک شخص کے drink کے بعد blood alcohol concentration ہے۔ Drive کرنے کی legal limit اسّی milligrams per سو millilitres of blood ہے۔ Drink کے کتنے hours بعد drive کرنا legal ہے؟ یہ graph ہے۔ Hours میں time x-axis پر ہے۔ Exam grid پر ہر hour کے دس چھوٹے squares ہیں، تو ایک چھوٹا square صفر اعشاریہ ایک hours ہے۔ Level تقریباً ایک سو پچاس کی peak تک چڑھتا ہے، پھر گرتا ہے۔ Limit، اسّی، y value ہے۔ اسّی سے ruler کی آڑی line لگائیں، وہاں تک جہاں یہ curve کے گرتے حصے سے ملے۔ پھر سیدھے نیچے آئیں۔ یہ x-axis سے دو اعشاریہ چار hours پر ملتی ہے۔ صفر اعشاریہ چار hours، صفر اعشاریہ چار ضرب ساٹھ، یعنی چوبیس minutes ہیں۔ تو drink کے دو اعشاریہ چار hours، یعنی دو hours چوبیس minutes بعد drive کرنا legal ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی اسّی کو answer دینا ہے۔ اسّی، y-axis پر limit ہے۔ Question hours پوچھتا ہے، تو answer x value ہے۔ ایک اور غلطی curve کا چڑھتا حصہ استعمال کرنا ہے۔ یہ بھی شروع کے قریب اسّی کو cross کرتا ہے۔ لیکن وہاں level ابھی بڑھ رہا ہے۔ گرتا ہوا حصہ استعمال کریں۔
-
-Your Turn۔ بخار والا ایک patient دوا لیتا ہے۔ Graph patient کے body temperature کو دکھاتا ہے۔ دوا کے کتنے hours بعد temperature گر کر اڑتیس degrees Celsius ہوتا ہے؟ یہاں رک کر خود حل کریں۔
-
-Answer۔ اڑتیس degrees Celsius y value ہے۔ اڑتیس سے curve تک آڑے جائیں۔ پھر سیدھے نیچے x-axis تک۔ Line چار اور پانچ کے بالکل بیچ میں ملتی ہے۔ تو answer چار اعشاریہ پانچ hours ہے، یعنی چار hours تیس minutes۔ تو ہر بار: طے کریں کون سی axis چاہیے۔ scale معلوم کریں۔ curve تک اور آڑے ruler lines لگائیں۔ value پڑھیں، اور unit لگائیں۔
+آپ ruler، thermometer، یا cricket scoreboard سے number پڑھتے ہیں۔ Graph numbers کی picture ہے۔ ایک line bottom پر، اور ایک side پر اوپر جاتی ہے۔ یہ axes ہیں۔ Value پڑھنا یعنی graph پر ایک number ڈھونڈنا، جیسے list میں اپنا roll number۔
+یہ graph دکھاتا ہے کہ drink کے بعد blood میں کتنی alcohol ہے۔ Time نیچے ہے۔ Blood میں مقدار side پر اوپر جاتی ہے۔ How many hours والا question نیچے کا number مانگتا ہے۔ How much والا side کا number مانگتا ہے۔
+تین words۔ Determine یعنی ڈھونڈ کر بتائیں۔ Estimate یعنی سمجھ داری والی قریبی value۔ Proportion یعنی whole کا حصہ، جیسے four میں سے ایک slice۔ اسے fraction، percentage یا decimal میں لکھ سکتے ہیں۔
+Step one۔ دیکھیں کس axis پر آپ کو پتا number ہے۔ Step two۔ ایک small square کی value نکالیں۔ دو numbers کے بیچ squares Count کریں، اور divide کریں۔ مثلاً اگلے question کے exam grid پر، ہر hour کے ten small squares ہیں۔
+Step three۔ Ruler سے line curve تک across کھینچیں، پھر سیدھا down۔ Step four۔ Number پڑھیں، اور unit لکھیں۔ عام طور پر تھوڑی range accept ہوتی ہے، مگر lines دھیان سے ہوں۔
+Exam trap! Limit eighty ہے، مگر eighty time نہیں۔ جواب hours میں ہے۔
+اور curve rising کے وقت بھی eighty سے گزرتا ہے۔ Falling والی side لیں، کیونکہ اس کے بعد level نیچے رہتا ہے۔ اس سے پہلے alcohol ابھی بڑھ رہی ہوتی ہے۔
+ایک real exam question، June twenty twenty-five، Paper one۔ Drive کرنے کی legal limit eighty سے کم ہے۔ Determine how many hours after drinking alcohol it would be legal for the person shown in the graph to drive. One mark.
+Start کریں side پر eighty سے۔ Curve کے falling حصے تک across جائیں۔ پھر سیدھا down۔ وہ two point four hours پر پہنچتا ہے۔ ایک hour کا point four، twenty-four minutes ہے، تو یہ two hours اور twenty-four minutes۔
+یہ رہی mark scheme۔ اس کے بعد کا کوئی بھی time صحیح ہے۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper two R۔ یہ ایک newborn baby ہے، دوبارہ بنایا ہوا۔ Estimate the proportion of the body that is the head. One mark.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ پورے body میں head تقریباً four بار آتا ہے۔ Picture میں چھوٹے حصے کا پوری length سے compare کرتے ہیں۔ تو یہ one quarter ہے۔ یعنی twenty-five per cent، یا nought point two five۔
+یاد رکھیں۔ پتا ہو کدھر read کرنا ہے، ruler لگائیں، اور unit دیں۔

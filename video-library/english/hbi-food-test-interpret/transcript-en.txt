@@ -1,11 +1,18 @@
-Idea. Each food test detects one nutrient. Benedict's solution tests for reducing sugar. A reducing sugar is a simple sugar, such as glucose. This test must be heated in a water bath. Iodine tests for starch. Biuret tests for protein. Ethanol and then water test for lipid. DCPIP tests for vitamin C. Learn the positive colour, and the negative colour, for every test.
-
-Method. Here is a sample, X. Step one: for each test, write the nutrient it detects. Benedict's for sugar. Iodine for starch. Biuret for protein. Step two: turn each colour into present or absent. Brick red: sugar is present. Yellow-brown: no starch. Blue: no protein. Step three: combine the readings to answer the question. Sample X contains reducing sugar, but no starch and no protein. If a question gives a colour, use it to name the reagent: blue-black means iodine. Tests are also used with Visking tubing. Visking tubing is a bag with tiny holes. Starch molecules are too large to pass through. Glucose is small enough to pass out. So the water outside gives a positive Benedict's test, but a negative iodine test.
-
-Worked example. Now a real exam question. Three food tests are done on one food solution. Describe what the tests show. Three marks. Here is the table. Iodine solution gave blue-black. Biuret solution gave purple. Benedict's solution stayed blue. Take them one at a time. Iodine turned blue-black. Iodine tests for starch, so starch is present. Biuret turned purple. Biuret tests for protein, so protein is present. Benedict's stayed blue. Blue is the negative result. So there is no reducing sugar. This is the mark most students miss. Here is the full answer. It is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is to say blue after Benedict's means sugar. Blue is the colour it starts with. So blue means no sugar. Another mistake is to list only the nutrients that are present. A negative result is a result too. Write it.
-
-Your turn. Three powders, P, Q and R, are tested with iodine and biuret. P gives yellow-brown and lilac. Q gives blue-black and blue. R gives blue-black and lilac. Which powders contain protein but no starch? Pause here and work it out.
-
-Answer. Turn each colour into present or absent. P: no starch, protein. Q: starch, no protein. R: starch and protein. Now combine the two conditions. Only P has protein but no starch. R has protein, but it also has starch. So, every time: say what each test detects. Turn every colour into present or absent. Then combine the readings to answer the question.
+Think of a traffic light. You do not need words, the colour tells you what to do. A food test is the same. You add a chemical, called a reagent, and the colour tells you what is inside. Each reagent looks for only one thing.
+Iodine looks for starch, the food in rice. Dark blue-black means yes. Yellow-brown means no. The reagent you write is: iodine solution.
+Biuret looks for protein, like in egg. Purple or lilac means yes. Blue means no. Benedict's looks for a simple sugar, and it must be warmed. Brick red means yes. Blue means no. You write: Benedict's solution.
+Two more. For fat, we shake with ethanol, then add water. A milky white cloud means fat. And DCPIP, a blue dye, tests for vitamin C. Vitamin C takes the blue away. The pot of hot water for Benedict's is a water bath.
+Step one. For each test, say which food it looks for. Step two. Turn every colour into present or absent. Present means it is there. Absent means it is not.
+Step three. Put the results together to answer the exact question, such as protein but no starch. Both parts must fit.
+Sometimes you go the other way. You see the colour, and you name the reagent. A blue-black result tells you it was iodine. A brick red result tells you it was Benedict's.
+Sometimes the test is done on a bag with tiny holes, called Visking tubing. Starch pieces are too big to get out, so they stay inside. You write: starch is present, too large to pass through Visking tubing.
+Exam trap! Blue after Benedict's does not mean sugar. Blue is the colour it starts with.
+And do not list only what is there. If a test shows nothing, write that it is absent. It is often a mark.
+A real exam question, January twenty twenty-three, Paper one. Three food tests are used on one food. Iodine went blue-black. Biuret went purple. Benedict's stayed blue. Describe what the food tests show about the dietary components in the food. Three marks.
+One test at a time. Iodine says starch is there. Biuret says protein is there. Benedict's stayed blue, so there is no reducing sugar.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-one, Paper two. Four powders, W, X, Y and Z, were tested. Here are the colours. Identify which powders contain protein but no starch. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Protein means biuret is purple. No starch means iodine stays yellow-brown. Only powder W and powder Z have both.
+Remember. Each test finds one thing. Turn every colour into present or absent, then put them together.

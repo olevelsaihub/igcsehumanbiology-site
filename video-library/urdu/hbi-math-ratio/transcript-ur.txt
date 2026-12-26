@@ -1,11 +1,16 @@
-Idea۔ Ratio دو amounts کا ایک مقررہ ترتیب میں موازنہ کرتا ہے۔ یہاں دو red cells اور چھ blue cells ہیں۔ Red to blue، دو to چھ ہے۔ دونوں کو دو سے divide کریں تو ایک to تین۔ ہر red cell کے لیے تین blue ہیں۔
-
-Method۔ Step ایک۔ دونوں values اسی ترتیب میں لکھیں جس میں question نام لیتا ہے۔ اگر لکھا ہو healthy person compared with person A، تو healthy value پہلے آتی ہے۔ Step دو۔ check کریں کہ دونوں values کی units ایک ہی ہیں۔ پھر simplify کریں۔ Simplest form کا مطلب ہے دونوں sides کو سب سے بڑے اس number سے divide کرنا جو دونوں میں جاتا ہو۔ دو سو پچاس to سات سو پچاس، ایک to تین بن جاتا ہے۔ Step تین۔ جس side کو question مانگے اسے ایک کے برابر کریں۔ ایک to n کے لیے دونوں sides کو پہلے number سے divide کریں۔ چار to دس، ایک to دو اعشاریہ پانچ بن جاتا ہے۔ n to ایک کے لیے دوسرے number سے divide کریں: صفر اعشاریہ چار to ایک۔ کچھ questions پوچھتے ہیں کہ ایک value دوسری سے کتنے times greater ہے۔ ایک کو دوسری سے divide کریں۔ دس، چار سے دو اعشاریہ پانچ times greater ہے، کیونکہ دس تقسیم چار، دو اعشاریہ پانچ ہے۔ Standard form بڑے number کو ایک number ضرب دس to the power کچھ کی شکل میں لکھتی ہے۔ ایسے numbers بھی اسی طرح کام کرتے ہیں۔ Divide کرنے کے لیے calculator استعمال کریں۔ چار اعشاریہ پانچ ضرب دس to the power چھ سے پانچ اعشاریہ چار ضرب دس to the power چھ، ایک to ایک اعشاریہ دو بن جاتا ہے۔
-
-Worked Example۔ یہ ایک real exam question ہے۔ Table میں تین لوگوں کے white blood cells ہیں۔ Healthy person کے white blood cells کا ratio، person A کے مقابلے میں، ایک to n کی form میں calculate کریں۔ White blood cell کی row ڈھونڈیں۔ Healthy person میں سات ہزار پانچ سو per cubic centimetre ہیں۔ Person A میں تیرہ ہزار سات سو پچاس۔ Question پہلے healthy person کا نام لیتا ہے، تو سات ہزار پانچ سو to تیرہ ہزار سات سو پچاس لکھیں۔ ایک to n کے لیے دونوں sides کو پہلے number، سات ہزار پانچ سو، سے divide کریں۔ سات ہزار پانچ سو تقسیم سات ہزار پانچ سو، ایک۔ تیرہ ہزار سات سو پچاس تقسیم سات ہزار پانچ سو، ایک اعشاریہ آٹھ تین تین۔ سمجھداری سے round کریں: ratio ایک to ایک اعشاریہ آٹھ تین ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی غلط ترتیب ہے: تیرہ ہزار سات سو پچاس to سات ہزار پانچ سو۔ Question نے healthy person کا نام پہلے لیا، اس لیے سات ہزار پانچ سو پہلے آتا ہے۔ ایک اور غلطی بہت جلد رک جانا ہے۔ سات ہزار پانچ سو to تیرہ ہزار سات سو پچاس ratio ہے، لیکن ایک to n کی form میں نہیں۔ اور اکیلا ایک اعشاریہ آٹھ تین کافی نہیں، اس کے ساتھ شروع کا ایک، اور colon بھی لکھیں۔
-
-Your Turn۔ آرام کی حالت میں ایک شخص ایک minute میں پندرہ بار سانس لیتا ہے۔ ورزش کے دوران وہ ایک minute میں چھتیس بار سانس لیتا ہے۔ Resting rate کا exercise rate سے ratio، ایک to n کی form میں دیں۔ یہاں رک کر خود حل کریں۔
-
-Answer۔ Question پہلے resting کا نام لیتا ہے۔ تو پندرہ to چھتیس لکھیں۔ دونوں sides کو پندرہ سے divide کریں۔ چھتیس تقسیم پندرہ، دو اعشاریہ چار۔ تو ratio ایک to دو اعشاریہ چار ہے۔ تو ہر بار: values نام کی ترتیب میں لکھیں۔ check کریں کہ units match کرتی ہیں۔ Divide کریں تاکہ مانگی گئی side ایک ہو۔ Answer colon کے ساتھ لکھیں۔
+ratio دو amounts کو ایک fixed order میں compare کرتا ہے۔ سوچیں desk پر two red cells اور six blue cells ہیں۔ Red to blue ہے two to six۔ ہم اسے دو dots سے لکھتے ہیں، جسے colon کہتے ہیں۔
+دونوں sides کو two سے Divide کریں، ملتا ہے one to three۔ یعنی ہر red cell کے لیے تین blue۔ یہ simplest form ہے۔ Simplest یعنی numbers مل کر اور چھوٹے نہیں ہو سکتے۔
+Order important ہے۔ roti بانٹتے وقت adults to children اور children to adults ایک نہیں۔ دو adults اور چار children، چار adults اور دو children سے بہت مختلف ہیں۔ Exam میں values اسی order میں لکھیں جس میں question نام لیتا ہے۔
+یہ لکھ لیں۔ One to n یعنی دونوں کو پہلے number سے divide کریں۔ N to one یعنی second number سے۔ Simplest form یعنی سب سے بڑے number سے divide کریں جو دونوں میں جائے۔ Two hundred and fifty، seven hundred and fifty میں تین بار جاتا ہے۔
+Step one۔ دونوں values نام والے order میں لکھیں۔ Step two۔ Check کریں کہ units same ہیں۔ Minutes اور hours کو change کیے بغیر compare نہیں کر سکتے۔ Grams اور kilograms کا بھی یہی ہے۔
+Step three۔ ایسے divide کریں کہ مانگی ہوئی side one بن جائے۔ Step four۔ Sensibly round کریں، اور colon لکھیں، بیچ والے دو dots۔ اپنی division دکھائیں، تاکہ examiner follow کر سکے۔
+Exam trap! Numbers الٹے، wrong order میں لکھنا۔ اور جلدی stopping۔ دو بڑے numbers ابھی one to n نہیں۔ n کا مطلب بس وہ number جو آخر میں ملتا ہے۔
+اور اکیلا number ratio نہیں۔ اسے one اور colon چاہیے۔
+ایک real exam question، November twenty twenty-four، Paper one۔ Calculate the ratio of the number of white blood cells in the healthy person compared with person A. Write your answer in the form of one to n. Two marks.
+table میں per cubic centimetre white blood cells ہیں۔ Healthy person، seven thousand five hundred۔ Person A، thirteen thousand seven hundred and fifty۔ Healthy کا نام first ہے، تو وہ first آئے گا۔ دونوں کو seven thousand five hundred سے Divide کریں۔ One to one point eight three۔ یعنی person A میں healthy person سے تقریباً دگنے white blood cells ہیں۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper one R۔ Area A کی girl کی diet میں cereals seventy-five per cent ہیں، اور Area B میں fifteen per cent۔ Calculate the ratio of A compared with B, in the form n to one. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Write کریں seventy-five to fifteen، کیونکہ Area A پہلے ہے۔ One دائیں طرف ہے، تو دونوں کو fifteen سے divide کریں۔ ملتا ہے five to one۔
+یاد رکھیں۔ نام والا order رکھیں، اور units match کریں۔ پھر مانگی ہوئی side کو one بنائیں، اور colon لکھیں۔

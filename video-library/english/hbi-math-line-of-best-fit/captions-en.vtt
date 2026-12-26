@@ -1,52 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.355
-Idea. A line of best fit is one line that shows the trend of the points. The trend is the overall pattern. In these made-up example results, heart rate goes up as running speed goes up. The line does not need to touch every point.
+00:00:01.200 --> 00:00:14.852
+Think of footprints across a playground. They wobble, but you can still see which way the person walked. A line of best fit does the same. It shows the trend, which means the overall pattern.
 
-00:00:16.500 --> 00:00:28.183
-Method. Step one. Look at all the points together. Do they follow a straight line, or do they bend? These points rise, then level off. So they need a curve, not a straight line.
+00:00:15.452 --> 00:00:33.394
+These made up dots are heart rate and running speed. The faster you run, the faster your heart beats. The line goes through the middle. It does not need to touch every dot. Some dots sit a little above it, and some a little below, like children standing around a queue.
 
-00:00:28.750 --> 00:00:40.112
-Step two. Look for an anomalous point. An anomalous result is one that does not fit the pattern, often because of an error. Leave it out. Do not bend your line to reach it.
+00:00:34.344 --> 00:00:48.149
+Some dots do not follow a straight road. They go down, then come back up, like a swing. Then you draw a smooth curve instead. In the exam, you write: curve of best fit.
 
-00:00:40.700 --> 00:00:48.067
-Step three. Draw one thin line, with a sharp pencil. Try to have about as many points above the line as below it.
+00:00:50.899 --> 00:01:11.259
+Copy these. Line of best fit, one single line showing the trend. Curve of best fit, one smooth curve. An anomalous result is a dot that does not fit the pattern. Leave it out. Maybe the timer was started late, or a number was copied wrongly.
 
-00:00:48.650 --> 00:00:56.925
-Step four. Start the line at the first point and stop it at the last point. Do not stretch it beyond your data unless the question asks.
+00:01:14.009 --> 00:01:25.714
+Step one. Look at all the dots together, and decide if the shape is straight or bent. Step two. Find any odd dot that sits far away from the others, and ignore it.
 
-00:00:57.500 --> 00:01:09.637
-Some patterns rise to a peak, then fall, like enzyme activity as temperature goes up. Draw one smooth curve over the top. Do not draw two straight lines meeting in a sharp point.
+00:01:26.314 --> 00:01:40.436
+Step three. Draw one thin line with a sharp pencil, with about as many dots above as below. Step four. Start at the first dot and stop at the last. Do not stretch it further.
 
-00:01:10.750 --> 00:01:30.161
-Worked example. Here is a real exam question. An enzyme is a protein that speeds up a reaction. A student adds an enzyme to milk and measures the pH every minute for 10 minutes. pH tells you how acidic a solution is. The results are plotted, and you must draw a line of best fit.
+00:01:43.186 --> 00:01:52.301
+Exam trap! Joining dot to dot is not a line of best fit. A thick, hairy or double line also loses the mark.
 
-00:01:30.750 --> 00:01:46.924
-Here is the table. The time goes from 1 to 10 minutes. The pH is 6.8, 6.4, 6.0, 5.8, 5.6, 5.2, 5.0, 4.8, 4.6 and 4.6.
+00:01:52.901 --> 00:02:00.115
+And do not force a straight ruler through dots that clearly bend. Or bend your line just to reach an odd dot.
 
-00:01:47.500 --> 00:01:54.900
-These are the ten points from the table: 6.8 at 1 minute, falling to 4.6 at 9 and at 10 minutes.
+00:02:02.865 --> 00:02:18.909
+A real exam question, November twenty twenty-four, Paper one. A student adds an enzyme to milk, and measures the p H every minute. p H tells you how acidic a liquid is. Draw a line of best fit. One mark.
 
-00:01:55.450 --> 00:02:07.618
-Now judge the shape. The pH falls steadily. At the end, the last two points are the same, so the pattern flattens a little. No point is far from the pattern, so there is no anomaly.
+00:02:19.859 --> 00:02:33.759
+Here are the ten points. The p H falls steadily, then flattens a little at the end. No point is far from the pattern. So draw one thin, smooth line from minute one to minute ten, through the middle.
 
-00:02:08.200 --> 00:02:21.298
-Draw one thin, smooth line from the 1-minute point to the 10-minute point. Points sit on both sides of it. It is not dot to dot. This answer is by olevels.com, not an official mark scheme.
+00:02:34.709 --> 00:02:36.096
+Here is the mark scheme.
 
-00:02:22.400 --> 00:02:33.737
-Common mistake. The most common mistake is joining the points dot to dot. That is not a line of best fit. A line of best fit is one smooth line through the middle of the points.
+00:02:36.696 --> 00:02:39.481
+Take a moment... and read the mark scheme.
 
-00:02:34.300 --> 00:02:45.477
-Other mistakes: bending the line to reach an anomalous point, or forcing a straight line through points that clearly curve. A thick or double line also loses the mark.
+00:02:50.231 --> 00:03:05.597
+Your turn! June twenty twenty-four, Paper one R. The table shows how long an enzyme takes to digest starch at different p H levels. Draw a curve of best fit. Describe the line you would draw. One mark.
 
-00:02:46.600 --> 00:03:12.251
-Your turn. A student tests their reaction time eight times in a row. Reaction time is how long it takes to respond. The times in seconds are 0.40, 0.35, 0.31, 0.45, 0.26, 0.24, 0.23 and 0.22. Plot them, then draw a line of best fit. Pause here and work it out.
+00:03:06.197 --> 00:03:10.444
+Say your answer. When you are ready, choose Continue to Answer.
 
-00:03:13.400 --> 00:03:24.721
-Answer. Plot the eight points. Most fall, then level off. But try 4, at 0.45 seconds, does not fit the pattern. It is anomalous, so leave it out.
+00:03:16.194 --> 00:03:27.294
+Answer. The time falls to its lowest at p H six, then rises again. So draw one smooth curve of best fit. Do not use straight lines.
 
-00:03:25.300 --> 00:03:36.605
-The rest of the points curve. So draw one thin, smooth curve from try 1 to try 8, through the middle of the points. It falls, then levels off, and it ignores try 4.
-
-00:03:37.200 --> 00:03:46.995
-So, every time: decide straight or curved. Leave out any anomaly. Draw one thin line with points on both sides. Start and stop with the data.
+00:03:27.894 --> 00:03:37.106
+Remember. Decide straight or curved, and leave out any odd dot. Then draw one thin line that follows the trend.
